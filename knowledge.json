@@ -1,41 +1,23 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "entries": [
     {
-      "area": "THIRD_PARTY_SOFTWARE",
-      "subarea": "BROWSER",
-      "symptom": "end_of_life",
+      "area": "RAID",
+      "subarea": "",
+      "symptom": "none_configured",
       "reports": 1,
       "installs": 1,
       "fixed": 0,
       "actions": [
         {
-          "name": "cmd:get-childitem",
+          "name": "cmd:get-disk",
           "reports": 1,
           "installs": 1,
           "fixed": 0
         },
         {
-          "name": "cmd:get-item",
-          "reports": 1,
-          "installs": 1,
-          "fixed": 0
-        },
-        {
-          "name": "cmd:get-itemproperty",
-          "reports": 1,
-          "installs": 1,
-          "fixed": 0
-        },
-        {
-          "name": "cmd:get-process",
-          "reports": 1,
-          "installs": 1,
-          "fixed": 0
-        },
-        {
-          "name": "pb:upgrade-app",
+          "name": "cmd:get-physicaldisk",
           "reports": 1,
           "installs": 1,
           "fixed": 0
@@ -53,6 +35,216 @@
         },
         "windows_build": {
           "17763": 1
+        }
+      }
+    },
+    {
+      "area": "RAM",
+      "subarea": "",
+      "symptom": "high_usage",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-ciminstance",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-process",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "critical": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      }
+    },
+    {
+      "area": "RAM",
+      "subarea": "",
+      "symptom": "process_high_usage",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-ciminstance",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-process",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "warning": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      }
+    },
+    {
+      "area": "REBOOT_PENDING",
+      "subarea": "",
+      "symptom": "",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 1,
+      "actions": [
+        {
+          "name": "pb:restart",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 1
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "unknown": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "conclusions": {
+        "needs_restart": 1
+      },
+      "proposed": [
+        {
+          "name": "pb:restart",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 1
+        }
+      ]
+    },
+    {
+      "area": "THIRD_PARTY_SOFTWARE",
+      "subarea": "BROWSER",
+      "symptom": "app_crash",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-item",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-process",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-winevent",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "critical": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      }
+    },
+    {
+      "area": "THIRD_PARTY_SOFTWARE",
+      "subarea": "BROWSER",
+      "symptom": "end_of_life",
+      "reports": 2,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-itemproperty",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "pb:upgrade-app",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-childitem",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-item",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-process",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 2
+        },
+        "machine_role": {
+          "server": 2
+        },
+        "severity": {
+          "unknown": 2
+        },
+        "windows_build": {
+          "17763": 2
         }
       }
     }
