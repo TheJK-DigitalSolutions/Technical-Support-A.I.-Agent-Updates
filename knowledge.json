@@ -1,29 +1,41 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "entries": [
     {
       "area": "BITLOCKER",
       "subarea": "",
       "symptom": "no_tpm",
-      "reports": 1,
+      "reports": 2,
       "installs": 1,
       "fixed": 0,
       "actions": [
         {
-          "name": "cmd:get-tpm",
-          "reports": 1,
-          "installs": 1,
-          "fixed": 0
-        },
-        {
           "name": "cmd:get-windowsfeature",
-          "reports": 1,
+          "reports": 2,
           "installs": 1,
           "fixed": 0
         },
         {
           "name": "cmd:manage-bde",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-ciminstance",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-service",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-tpm",
           "reports": 1,
           "installs": 1,
           "fixed": 0
@@ -31,19 +43,20 @@
       ],
       "dist": {
         "machine_hardware": {
-          "physical": 1
+          "physical": 2
         },
         "machine_role": {
-          "server": 1
+          "server": 2
         },
         "severity": {
-          "unknown": 1
+          "unknown": 2
         },
         "windows_build": {
-          "17763": 1
+          "17763": 2
         }
       },
       "conclusions": {
+        "needs_hardware": 1,
         "needs_technician_config": 1
       }
     },
@@ -150,6 +163,80 @@
       ]
     },
     {
+      "area": "DISK",
+      "subarea": "H",
+      "symptom": "low_space",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-childitem",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-ciminstance",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "pb:cleanup-temp",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "pb:free-space",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "warning": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "conclusions": {
+        "needs_technician_config": 1
+      },
+      "blocked_reasons": [
+        {
+          "name": "policy:other",
+          "reports": 1,
+          "installs": 1
+        }
+      ],
+      "proposed": [
+        {
+          "name": "pb:cleanup-temp",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 0
+        },
+        {
+          "name": "pb:free-space",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 0
+        }
+      ]
+    },
+    {
       "area": "FSRM_QUOTA",
       "subarea": "",
       "symptom": "no_quotas",
@@ -192,18 +279,69 @@
       "area": "RAID",
       "subarea": "",
       "symptom": "none_configured",
-      "reports": 2,
+      "reports": 3,
       "installs": 1,
       "fixed": 0,
       "actions": [
         {
           "name": "cmd:get-physicaldisk",
-          "reports": 2,
+          "reports": 3,
           "installs": 1,
           "fixed": 0
         },
         {
           "name": "cmd:get-disk",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 3
+        },
+        "machine_role": {
+          "server": 3
+        },
+        "severity": {
+          "unknown": 3
+        },
+        "windows_build": {
+          "17763": 3
+        }
+      },
+      "conclusions": {
+        "needs_hardware": 2
+      }
+    },
+    {
+      "area": "RAM",
+      "subarea": "",
+      "symptom": "",
+      "reports": 2,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-process",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-ciminstance",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-service",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "pb:close-app",
           "reports": 1,
           "installs": 1,
           "fixed": 0
@@ -224,45 +362,13 @@
         }
       },
       "conclusions": {
-        "needs_hardware": 1
-      }
-    },
-    {
-      "area": "RAM",
-      "subarea": "",
-      "symptom": "",
-      "reports": 1,
-      "installs": 1,
-      "fixed": 0,
-      "actions": [
-        {
-          "name": "cmd:get-process",
-          "reports": 1,
-          "installs": 1,
-          "fixed": 0
-        }
-      ],
-      "dist": {
-        "machine_hardware": {
-          "physical": 1
-        },
-        "machine_role": {
-          "server": 1
-        },
-        "severity": {
-          "unknown": 1
-        },
-        "windows_build": {
-          "17763": 1
-        }
-      },
-      "conclusions": {
+        "culprit_identified": 1,
         "needs_user_action": 1
       },
       "proposed": [
         {
           "name": "pb:close-app",
-          "reports": 1,
+          "reports": 2,
           "installs": 1,
           "declined": 1,
           "fixed": 0
@@ -309,12 +415,18 @@
       "area": "RAM",
       "subarea": "",
       "symptom": "process_high_usage",
-      "reports": 2,
+      "reports": 3,
       "installs": 1,
       "fixed": 0,
       "actions": [
         {
           "name": "cmd:get-ciminstance",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-process",
           "reports": 2,
           "installs": 1,
           "fixed": 0
@@ -326,7 +438,7 @@
           "fixed": 0
         },
         {
-          "name": "cmd:get-process",
+          "name": "pb:close-app",
           "reports": 1,
           "installs": 1,
           "fixed": 0
@@ -334,25 +446,25 @@
       ],
       "dist": {
         "machine_hardware": {
-          "physical": 2
+          "physical": 3
         },
         "machine_role": {
-          "server": 2
+          "server": 3
         },
         "severity": {
-          "warning": 2
+          "warning": 3
         },
         "windows_build": {
-          "17763": 2
+          "17763": 3
         }
       },
       "conclusions": {
-        "needs_user_action": 1
+        "needs_user_action": 2
       },
       "proposed": [
         {
           "name": "pb:close-app",
-          "reports": 1,
+          "reports": 2,
           "installs": 1,
           "declined": 1,
           "fixed": 0
@@ -405,31 +517,31 @@
       "area": "THIRD_PARTY_SOFTWARE",
       "subarea": "BROWSER",
       "symptom": "app_crash",
-      "reports": 2,
+      "reports": 3,
       "installs": 1,
       "fixed": 0,
       "actions": [
         {
-          "name": "cmd:get-winevent",
+          "name": "cmd:get-ciminstance",
           "reports": 2,
           "installs": 1,
           "fixed": 0
         },
         {
-          "name": "cmd:get-ciminstance",
-          "reports": 1,
-          "installs": 1,
-          "fixed": 0
-        },
-        {
           "name": "cmd:get-date",
-          "reports": 1,
+          "reports": 2,
           "installs": 1,
           "fixed": 0
         },
         {
           "name": "cmd:get-item",
-          "reports": 1,
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-winevent",
+          "reports": 2,
           "installs": 1,
           "fixed": 0
         },
@@ -442,20 +554,22 @@
       ],
       "dist": {
         "machine_hardware": {
-          "physical": 2
+          "physical": 3
         },
         "machine_role": {
-          "server": 2
+          "server": 3
         },
         "severity": {
-          "critical": 2
+          "critical": 2,
+          "warning": 1
         },
         "windows_build": {
-          "17763": 2
+          "17763": 3
         }
       },
       "conclusions": {
-        "culprit_identified": 1
+        "culprit_identified": 1,
+        "recovered_by_itself": 1
       }
     },
     {
