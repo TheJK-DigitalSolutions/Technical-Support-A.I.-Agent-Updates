@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "note": "Κατάλογος λογισμικού (Κανόνας 17/21). Ένα ΚΟΙΝΟ αρχείο για ιδιώτες και επιχειρήσεις: μόνο εγγραφές δωρεάν και για επιχειρήσεις. Η ΛΙΣΤΑ εγγραφών είναι seed που εγκρίνεται σε κάθε έκδοση· τα στοιχεία (URL, άδεια, ενεργό project, λήξη υποστήριξης, υπογραφή installers) ανανεώνονται αυτόματα από το workflow catalogs.yml. Εγγραφή με suspended:true παραλείπεται από τον agent.",
   "categories": [
     {
@@ -812,6 +812,7 @@
       "majorFromVersion": "^(\\d+)",
       "sameMajorOnly": false,
       "url": "https://download.mozilla.org/?product=firefox-latest-ssl&os=win64&lang={lang}",
+      "langFromName": "\\(x(?:64|86) ([a-z]{2,3}(?:-[A-Za-z0-9]{2,8})?)\\)",
       "langMap": {
         "el": "el",
         "en": "en-US",
