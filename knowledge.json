@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "entries": [
     {
       "area": "BITLOCKER",
@@ -630,38 +630,39 @@
       "area": "WSUS",
       "subarea": "",
       "symptom": "db_large",
-      "reports": 1,
+      "reports": 2,
       "installs": 1,
       "fixed": 0,
       "actions": [
         {
           "name": "pb:wsus-maintenance",
-          "reports": 1,
+          "reports": 2,
           "installs": 1,
           "fixed": 0
         }
       ],
       "dist": {
         "machine_hardware": {
-          "physical": 1
+          "physical": 2
         },
         "machine_role": {
-          "server": 1
+          "server": 2
         },
         "severity": {
-          "warning": 1
+          "warning": 2
         },
         "windows_build": {
-          "17763": 1
+          "17763": 2
         }
       },
       "conclusions": {
+        "needs_capability": 1,
         "needs_technician_config": 1
       },
       "proposed": [
         {
           "name": "pb:wsus-maintenance",
-          "reports": 1,
+          "reports": 2,
           "installs": 1,
           "declined": 0,
           "fixed": 0
