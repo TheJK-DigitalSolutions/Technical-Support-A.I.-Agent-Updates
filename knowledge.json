@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "entries": [
     {
       "area": "BITLOCKER",
@@ -104,6 +104,94 @@
       "conclusions": {
         "needs_technician_config": 1
       }
+    },
+    {
+      "area": "CPU",
+      "subarea": "",
+      "symptom": "persistent_process_usage",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 1,
+      "actions": [
+        {
+          "name": "cmd:get-process",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 1
+        },
+        {
+          "name": "cmd:get-service",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 1
+        },
+        {
+          "name": "cmd:restart-service",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 1
+        },
+        {
+          "name": "pb:cleanup-temp",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 1
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "critical": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "conclusions": {
+        "needs_user_action": 1
+      },
+      "blocked_reasons": [
+        {
+          "name": "cmd:invoke-sqlcmd",
+          "reports": 1,
+          "installs": 1
+        }
+      ],
+      "proposed": [
+        {
+          "name": "cmd:restart-service",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 1
+        },
+        {
+          "name": "pb:cleanup-temp",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 1
+        },
+        {
+          "name": "pb:close-app",
+          "reports": 1,
+          "installs": 1,
+          "declined": 1,
+          "fixed": 1
+        },
+        {
+          "name": "pb:restart",
+          "reports": 1,
+          "installs": 1,
+          "declined": 1,
+          "fixed": 1
+        }
+      ]
     },
     {
       "area": "DISK",
