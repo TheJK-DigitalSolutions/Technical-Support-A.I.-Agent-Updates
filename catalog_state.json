@@ -66,11 +66,11 @@
     "diag-windirstat#url": 0,
     "diag-librehardwaremonitor#url": 0,
     "diag-autoruns#url": 0,
-    "up-temurin-8#inst": 7,
-    "up-temurin-11#inst": 7,
-    "up-temurin-17#inst": 7,
-    "up-temurin-21#inst": 7,
-    "up-firefox#inst": 7
+    "up-temurin-8#inst": 8,
+    "up-temurin-11#inst": 8,
+    "up-temurin-17#inst": 8,
+    "up-temurin-21#inst": 8,
+    "up-firefox#inst": 8
   },
   "suspended": {
     "eol-office": false,
