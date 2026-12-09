@@ -2024,7 +2024,9 @@
       "license": "Dell (δωρεάν εργαλείο)",
       "commercialUseFree": true,
       "mayOfferBios": true,
-      "url": "https://dl.dell.com/FOLDER14424601M/1/Dell-Command-Update-Windows-Universal-Application_FGK9X_WIN64_5.7.0_A00.EXE"
+      "url": "https://dl.dell.com/FOLDER14424601M/1/Dell-Command-Update-Windows-Universal-Application_FGK9X_WIN64_5.7.0_A00.EXE",
+      "suspended": true,
+      "suspendedReason": "ο εκδότης (Dell Technologies Inc.) δεν είναι ο καρφωμένος (Dell Inc)"
     },
     {
       "id": "dt-hp-hpsa",
@@ -2090,7 +2092,7 @@
         "dl.dell.com",
         "downloads.dell.com"
       ],
-      "signer": "Dell Inc",
+      "signer": "Dell Technologies Inc.",
       "silentArgs": [
         "/s"
       ],
@@ -2106,7 +2108,11 @@
       "supportUrl": "https://www.dell.com/support/home/",
       "license": "Dell (δωρεάν εργαλείο)",
       "commercialUseFree": true,
-      "url": "https://downloads.dell.com/FOLDER15213121M/1/Systems-Management_Application_RDVR3_WN64_2.3.0.2_A00.EXE"
+      "url": "https://downloads.dell.com/FOLDER15213121M/1/Systems-Management_Application_RDVR3_WN64_2.3.0.2_A00.EXE",
+      "verified": {
+        "signer": "Dell Technologies Inc.",
+        "sha256": "b6d75e2d4245f17140d6a84eb5c8d2b31824cdbe1e198fc09a841bba7135f022"
+      }
     },
     {
       "id": "dt-lenovo-lxce",
@@ -2347,7 +2353,7 @@
           "/tools/releases/"
         ]
       },
-      "signer": "Broadcom Inc.",
+      "signer": "Broadcom Inc",
       "silentArgs": [
         "/S",
         "/v",
@@ -2364,7 +2370,11 @@
       "openHint": "Τα VMware Tools βάζουν μόνα τους τους drivers του εικονικού μηχανήματος· χρειάζεται επανεκκίνηση.",
       "supportUrl": "https://knowledge.broadcom.com/",
       "license": "VMware (δωρεάν)",
-      "commercialUseFree": true
+      "commercialUseFree": true,
+      "verified": {
+        "signer": "Broadcom Inc",
+        "sha256": "2a5c6f731331c6a6fac2341c8d852637f66e204877f33d58bfec96732310cb8e"
+      }
     },
     {
       "id": "dt-virtio",
@@ -2384,7 +2394,7 @@
         "server"
       ],
       "kind": "msi",
-      "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/latest-virtio/virtio-win-gt-x64.msi",
+      "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.302-1/virtio-win-gt-x64.msi",
       "allowedHosts": [
         "fedorapeople.org"
       ],
@@ -2409,7 +2419,9 @@
       "openHint": "Οι drivers VirtIO μπαίνουν μόνοι τους· μετά την επανεκκίνηση οι εικονικές συσκευές δουλεύουν κανονικά.",
       "supportUrl": "https://github.com/virtio-win/virtio-win-pkg-scripts",
       "license": "GPL-2.0/BSD-3-Clause",
-      "commercialUseFree": true
+      "commercialUseFree": true,
+      "suspended": true,
+      "suspendedReason": "η υπογραφή δεν είναι έγκυρη (NotSigned)"
     }
   ],
   "vendorSupport": [
@@ -2508,7 +2520,9 @@
       "systemMakers": [
         "^Acer\\b"
       ],
-      "url": "https://www.acer.com/us-en/support/drivers-and-manuals"
+      "url": "https://www.acer.com/us-en/support/drivers-and-manuals",
+      "suspended": true,
+      "suspendedReason": "url: The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing."
     },
     {
       "id": "vs-gigabyte",
@@ -2593,7 +2607,7 @@
         "dotnetcli.azureedge.net",
         "dotnetcli.blob.core.windows.net"
       ],
-      "signer": "Microsoft Corporation",
+      "signer": ".NET",
       "silentArgs": [
         "/install",
         "/quiet",
@@ -2608,7 +2622,11 @@
         "dotnetDesktop": 8
       },
       "license": "MIT",
-      "commercialUseFree": true
+      "commercialUseFree": true,
+      "verified": {
+        "signer": ".NET",
+        "sha256": "37aa8a02acc1973ddd7e3de993a02007ccef26b48fa35b09d087fa8ab4602795"
+      }
     }
   ],
   "systemTools": [
