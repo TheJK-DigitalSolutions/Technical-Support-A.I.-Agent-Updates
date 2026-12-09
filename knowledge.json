@@ -1,0 +1,1492 @@
+{
+  "schemaVersion": 2,
+  "updated": "2026-12-08",
+  "entries": [
+    {
+      "area": "ANTIVIRUS",
+      "subarea": "events",
+      "symptom": "ransomware_block",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-authenticodesignature",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-mpcomputerstatus",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-mpthreatdetection",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-winevent",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:start-mpscan",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:update-mpsignature",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "pb:cfa-allow-app",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "pb:defender-remove",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "critical": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "conclusions": {
+        "benign_expected": 1
+      },
+      "proposed": [
+        {
+          "name": "cmd:start-mpscan",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:update-mpsignature",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 0
+        },
+        {
+          "name": "pb:cfa-allow-app",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 0
+        },
+        {
+          "name": "pb:defender-remove",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 0
+        }
+      ]
+    },
+    {
+      "area": "BITLOCKER",
+      "subarea": "",
+      "symptom": "no_tpm",
+      "reports": 2,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-windowsfeature",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:manage-bde",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-ciminstance",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-service",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-tpm",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 2
+        },
+        "machine_role": {
+          "server": 2
+        },
+        "severity": {
+          "unknown": 2
+        },
+        "windows_build": {
+          "17763": 2
+        }
+      },
+      "conclusions": {
+        "needs_hardware": 1,
+        "needs_technician_config": 1
+      }
+    },
+    {
+      "area": "CLUSTER",
+      "subarea": "",
+      "symptom": "unconfigured",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-ciminstance",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-service",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-windowsfeature",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "unknown": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "conclusions": {
+        "needs_technician_config": 1
+      }
+    },
+    {
+      "area": "CPU",
+      "subarea": "",
+      "symptom": "persistent_process_usage",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 1,
+      "actions": [
+        {
+          "name": "cmd:get-process",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 1
+        },
+        {
+          "name": "cmd:get-service",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 1
+        },
+        {
+          "name": "cmd:restart-service",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 1
+        },
+        {
+          "name": "pb:cleanup-temp",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 1
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "critical": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "conclusions": {
+        "needs_user_action": 1
+      },
+      "blocked_reasons": [
+        {
+          "name": "cmd:invoke-sqlcmd",
+          "reports": 1,
+          "installs": 1
+        }
+      ],
+      "proposed": [
+        {
+          "name": "cmd:restart-service",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 1
+        },
+        {
+          "name": "pb:cleanup-temp",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 1
+        },
+        {
+          "name": "pb:close-app",
+          "reports": 1,
+          "installs": 1,
+          "declined": 1,
+          "fixed": 1
+        },
+        {
+          "name": "pb:restart",
+          "reports": 1,
+          "installs": 1,
+          "declined": 1,
+          "fixed": 1
+        }
+      ]
+    },
+    {
+      "area": "DISK",
+      "subarea": "",
+      "symptom": "",
+      "reports": 3,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-volume",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:dism",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-childitem",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-scheduledtask",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-service",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 3
+        },
+        "machine_role": {
+          "server": 3
+        },
+        "severity": {
+          "unknown": 3
+        },
+        "windows_build": {
+          "17763": 3
+        }
+      },
+      "conclusions": {
+        "culprit_identified": 2,
+        "needs_technician_config": 1
+      },
+      "blocked_reasons": [
+        {
+          "name": "cmd:autosize",
+          "reports": 1,
+          "installs": 1
+        },
+        {
+          "name": "policy:other",
+          "reports": 2,
+          "installs": 1
+        }
+      ],
+      "proposed": [
+        {
+          "name": "pb:cleanup-temp",
+          "reports": 1,
+          "installs": 1,
+          "declined": 1,
+          "fixed": 0
+        }
+      ]
+    },
+    {
+      "area": "DISK",
+      "subarea": "C",
+      "symptom": "critical_space",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-childitem",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "pb:cleanup-temp",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "pb:free-space",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "measured_range": {
+          "free_space_0_5_pct": 1
+        },
+        "severity": {
+          "critical": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "proposed": [
+        {
+          "name": "pb:cleanup-temp",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 0
+        },
+        {
+          "name": "pb:free-space",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 0
+        }
+      ]
+    },
+    {
+      "area": "DISK",
+      "subarea": "C",
+      "symptom": "low_space",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-childitem",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-itemproperty",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-volume",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "pb:cleanup-temp",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "pb:free-space",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "measured_range": {
+          "free_space_0_5_pct": 1
+        },
+        "severity": {
+          "warning": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "blocked_reasons": [
+        {
+          "name": "policy:other",
+          "reports": 1,
+          "installs": 1
+        }
+      ],
+      "proposed": [
+        {
+          "name": "pb:cleanup-temp",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 0
+        },
+        {
+          "name": "pb:close-app",
+          "reports": 1,
+          "installs": 1,
+          "declined": 1,
+          "fixed": 0
+        },
+        {
+          "name": "pb:free-space",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 0
+        }
+      ]
+    },
+    {
+      "area": "DISK",
+      "subarea": "C",
+      "symptom": "space_rescue",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "pb:space-guard",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "critical": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "proposed": [
+        {
+          "name": "pb:space-guard",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 0
+        }
+      ]
+    },
+    {
+      "area": "DISK",
+      "subarea": "H",
+      "symptom": "low_space",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-childitem",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-ciminstance",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "pb:cleanup-temp",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "pb:free-space",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "warning": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "conclusions": {
+        "needs_technician_config": 1
+      },
+      "blocked_reasons": [
+        {
+          "name": "policy:other",
+          "reports": 1,
+          "installs": 1
+        }
+      ],
+      "proposed": [
+        {
+          "name": "pb:cleanup-temp",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 0
+        },
+        {
+          "name": "pb:free-space",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 0
+        }
+      ]
+    },
+    {
+      "area": "FSRM_QUOTA",
+      "subarea": "",
+      "symptom": "no_quotas",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-fsrmquota",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-service",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "unknown": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "conclusions": {
+        "needs_technician_config": 1
+      }
+    },
+    {
+      "area": "OTHER",
+      "subarea": "",
+      "symptom": "",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "unknown": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "conclusions": {
+        "needs_user_action": 1
+      },
+      "proposed": [
+        {
+          "name": "pb:wsus-maintenance",
+          "reports": 1,
+          "installs": 1,
+          "declined": 1,
+          "fixed": 0
+        }
+      ]
+    },
+    {
+      "area": "RAID",
+      "subarea": "",
+      "symptom": "none_configured",
+      "reports": 3,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-physicaldisk",
+          "reports": 3,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-disk",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 3
+        },
+        "machine_role": {
+          "server": 3
+        },
+        "severity": {
+          "unknown": 3
+        },
+        "windows_build": {
+          "17763": 3
+        }
+      },
+      "conclusions": {
+        "needs_hardware": 2
+      }
+    },
+    {
+      "area": "RAM",
+      "subarea": "",
+      "symptom": "",
+      "reports": 2,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-process",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-ciminstance",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-service",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "pb:close-app",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 2
+        },
+        "machine_role": {
+          "server": 2
+        },
+        "severity": {
+          "unknown": 2
+        },
+        "windows_build": {
+          "17763": 2
+        }
+      },
+      "conclusions": {
+        "culprit_identified": 1,
+        "needs_user_action": 1
+      },
+      "proposed": [
+        {
+          "name": "pb:close-app",
+          "reports": 2,
+          "installs": 1,
+          "declined": 1,
+          "fixed": 0
+        }
+      ]
+    },
+    {
+      "area": "RAM",
+      "subarea": "",
+      "symptom": "high_usage",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-ciminstance",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-process",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "critical": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      }
+    },
+    {
+      "area": "RAM",
+      "subarea": "",
+      "symptom": "process_high_usage",
+      "reports": 3,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-ciminstance",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-process",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-item",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "pb:close-app",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 3
+        },
+        "machine_role": {
+          "server": 3
+        },
+        "severity": {
+          "warning": 3
+        },
+        "windows_build": {
+          "17763": 3
+        }
+      },
+      "conclusions": {
+        "needs_user_action": 2
+      },
+      "proposed": [
+        {
+          "name": "pb:close-app",
+          "reports": 2,
+          "installs": 1,
+          "declined": 1,
+          "fixed": 0
+        }
+      ]
+    },
+    {
+      "area": "REBOOT_PENDING",
+      "subarea": "",
+      "symptom": "",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 1,
+      "actions": [
+        {
+          "name": "pb:restart",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 1
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "unknown": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "conclusions": {
+        "needs_restart": 1
+      },
+      "proposed": [
+        {
+          "name": "pb:restart",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 1
+        }
+      ]
+    },
+    {
+      "area": "SERVICE_STOPPED",
+      "subarea": "",
+      "symptom": "",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 1,
+      "actions": [
+        {
+          "name": "cmd:get-service",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 1
+        },
+        {
+          "name": "cmd:start-service",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 1
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "unknown": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "conclusions": {
+        "culprit_identified": 1
+      },
+      "proposed": [
+        {
+          "name": "cmd:start-service",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 1
+        }
+      ]
+    },
+    {
+      "area": "SQL",
+      "subarea": "server",
+      "symptom": "memory_share",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-process",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-winevent",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "unknown": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "conclusions": {
+        "needs_technician_config": 1
+      },
+      "blocked_reasons": [
+        {
+          "name": "policy:other",
+          "reports": 1,
+          "installs": 1
+        }
+      ],
+      "proposed": [
+        {
+          "name": "pb:close-app",
+          "reports": 1,
+          "installs": 1,
+          "declined": 1,
+          "fixed": 0
+        }
+      ]
+    },
+    {
+      "area": "THIRD_PARTY_SOFTWARE",
+      "subarea": "BROWSER",
+      "symptom": "app_crash",
+      "reports": 3,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-ciminstance",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-date",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-item",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-winevent",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-process",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 3
+        },
+        "machine_role": {
+          "server": 3
+        },
+        "severity": {
+          "critical": 2,
+          "warning": 1
+        },
+        "windows_build": {
+          "17763": 3
+        }
+      },
+      "conclusions": {
+        "culprit_identified": 1,
+        "recovered_by_itself": 1
+      }
+    },
+    {
+      "area": "THIRD_PARTY_SOFTWARE",
+      "subarea": "BROWSER",
+      "symptom": "end_of_life",
+      "reports": 5,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-item",
+          "reports": 4,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-itemproperty",
+          "reports": 4,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "pb:upgrade-app",
+          "reports": 3,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:test-path",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-childitem",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-process",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-service",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 5
+        },
+        "machine_role": {
+          "server": 5
+        },
+        "severity": {
+          "unknown": 5
+        },
+        "windows_build": {
+          "17763": 5
+        }
+      },
+      "conclusions": {
+        "benign_expected": 1,
+        "needs_technician_config": 1
+      },
+      "proposed": [
+        {
+          "name": "pb:close-app",
+          "reports": 2,
+          "installs": 1,
+          "declined": 2,
+          "fixed": 0
+        },
+        {
+          "name": "pb:upgrade-app",
+          "reports": 1,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 0
+        }
+      ]
+    },
+    {
+      "area": "WSUS",
+      "subarea": "",
+      "symptom": "",
+      "reports": 2,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [
+        {
+          "name": "cmd:get-childitem",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-ciminstance",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-date",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-itemproperty",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-service",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-volume",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        },
+        {
+          "name": "cmd:get-winevent",
+          "reports": 1,
+          "installs": 1,
+          "fixed": 0
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 2
+        },
+        "machine_role": {
+          "server": 2
+        },
+        "severity": {
+          "unknown": 2
+        },
+        "windows_build": {
+          "17763": 2
+        }
+      },
+      "conclusions": {
+        "culprit_identified": 2
+      },
+      "blocked_reasons": [
+        {
+          "name": "policy:other",
+          "reports": 1,
+          "installs": 1
+        }
+      ]
+    },
+    {
+      "area": "WSUS",
+      "subarea": "",
+      "symptom": "check_failed",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "warning": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "conclusions": {
+        "needs_user_action": 1
+      },
+      "proposed": [
+        {
+          "name": "pb:wsus-maintenance",
+          "reports": 1,
+          "installs": 1,
+          "declined": 1,
+          "fixed": 0
+        }
+      ]
+    },
+    {
+      "area": "WSUS",
+      "subarea": "",
+      "symptom": "db_large",
+      "reports": 3,
+      "installs": 1,
+      "fixed": 1,
+      "actions": [
+        {
+          "name": "pb:wsus-maintenance",
+          "reports": 3,
+          "installs": 1,
+          "fixed": 1
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 3
+        },
+        "machine_role": {
+          "server": 3
+        },
+        "severity": {
+          "warning": 3
+        },
+        "windows_build": {
+          "17763": 3
+        }
+      },
+      "conclusions": {
+        "needs_capability": 1,
+        "needs_technician_config": 1
+      },
+      "proposed": [
+        {
+          "name": "pb:wsus-maintenance",
+          "reports": 3,
+          "installs": 1,
+          "declined": 0,
+          "fixed": 1
+        }
+      ]
+    },
+    {
+      "area": "WSUS",
+      "subarea": "",
+      "symptom": "download_exceeds_disk",
+      "reports": 3,
+      "installs": 1,
+      "fixed": 1,
+      "actions": [
+        {
+          "name": "pb:wsus-maintenance",
+          "reports": 2,
+          "installs": 1,
+          "fixed": 1
+        }
+      ],
+      "dist": {
+        "machine_hardware": {
+          "physical": 3
+        },
+        "machine_role": {
+          "server": 3
+        },
+        "severity": {
+          "warning": 3
+        },
+        "windows_build": {
+          "17763": 3
+        }
+      },
+      "conclusions": {
+        "needs_capability": 1,
+        "needs_user_action": 1
+      },
+      "proposed": [
+        {
+          "name": "pb:wsus-maintenance",
+          "reports": 3,
+          "installs": 1,
+          "declined": 1,
+          "fixed": 1
+        }
+      ]
+    },
+    {
+      "area": "WSUS",
+      "subarea": "",
+      "symptom": "no_clients",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "unknown": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "conclusions": {
+        "needs_user_action": 1
+      },
+      "proposed": [
+        {
+          "name": "pb:wsus-maintenance",
+          "reports": 1,
+          "installs": 1,
+          "declined": 1,
+          "fixed": 0
+        }
+      ]
+    },
+    {
+      "area": "WSUS",
+      "subarea": "",
+      "symptom": "service_stopped",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "warning": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      },
+      "conclusions": {
+        "needs_user_action": 1
+      },
+      "proposed": [
+        {
+          "name": "pb:wsus-maintenance",
+          "reports": 1,
+          "installs": 1,
+          "declined": 1,
+          "fixed": 0
+        }
+      ]
+    },
+    {
+      "area": "WSUS",
+      "subarea": "",
+      "symptom": "setup_pending",
+      "reports": 1,
+      "installs": 1,
+      "fixed": 0,
+      "actions": [],
+      "dist": {
+        "machine_hardware": {
+          "physical": 1
+        },
+        "machine_role": {
+          "server": 1
+        },
+        "severity": {
+          "unknown": 1
+        },
+        "windows_build": {
+          "17763": 1
+        }
+      }
+    }
+  ]
+}
