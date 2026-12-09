@@ -2004,7 +2004,7 @@
         "dl.dell.com",
         "downloads.dell.com"
       ],
-      "signer": "Dell Inc",
+      "signer": "Dell Technologies Inc.",
       "silentArgs": [
         "/s"
       ],
@@ -2025,8 +2025,10 @@
       "commercialUseFree": true,
       "mayOfferBios": true,
       "url": "https://dl.dell.com/FOLDER14424601M/1/Dell-Command-Update-Windows-Universal-Application_FGK9X_WIN64_5.7.0_A00.EXE",
-      "suspended": true,
-      "suspendedReason": "ο εκδότης (Dell Technologies Inc.) δεν είναι ο καρφωμένος (Dell Inc)"
+      "verified": {
+        "signer": "Dell Technologies Inc.",
+        "sha256": "98c20d9809d7469a760b42a9a258e8c67a35c6cf46aa6a9c173e29d39a056d89"
+      }
     },
     {
       "id": "dt-hp-hpsa",
@@ -2394,7 +2396,13 @@
         "server"
       ],
       "kind": "msi",
-      "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.302-1/virtio-win-gt-x64.msi",
+      "source": "guide",
+      "guideSteps": [
+        "Κατέβασε το «virtio-win.iso» (σταθερή έκδοση) από την επίσημη σελίδα του έργου: https://github.com/virtio-win/virtio-win-pkg-scripts (ενότητα «Downloads»).",
+        "Δεξί κλικ στο ISO → «Προσάρτηση» (Mount): ανοίγει σαν δίσκος.",
+        "Από αυτόν τον δίσκο τρέξε ως διαχειριστής το «virtio-win-guest-tools.exe» και ακολούθησε τα βήματα.",
+        "Κάνε επανεκκίνηση· μετά οι εικονικές συσκευές δουλεύουν κανονικά."
+      ],
       "allowedHosts": [
         "fedorapeople.org"
       ],
@@ -2419,9 +2427,7 @@
       "openHint": "Οι drivers VirtIO μπαίνουν μόνοι τους· μετά την επανεκκίνηση οι εικονικές συσκευές δουλεύουν κανονικά.",
       "supportUrl": "https://github.com/virtio-win/virtio-win-pkg-scripts",
       "license": "GPL-2.0/BSD-3-Clause",
-      "commercialUseFree": true,
-      "suspended": true,
-      "suspendedReason": "η υπογραφή δεν είναι έγκυρη (NotSigned)"
+      "commercialUseFree": true
     }
   ],
   "vendorSupport": [
@@ -2522,7 +2528,7 @@
       ],
       "url": "https://www.acer.com/us-en/support/drivers-and-manuals",
       "suspended": true,
-      "suspendedReason": "url: The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing."
+      "suspendedReason": "url: An error occurred while sending the request."
     },
     {
       "id": "vs-gigabyte",
