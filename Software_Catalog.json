@@ -1933,5 +1933,712 @@
         }
       ]
     }
+  ],
+  "driverTools": [
+    {
+      "id": "dt-lenovo-su",
+      "name": "Lenovo System Update",
+      "vendor": "Lenovo",
+      "role": "oem",
+      "match": {
+        "systemMakers": [
+          "^LENOVO\\b"
+        ]
+      },
+      "platforms": [
+        "pc"
+      ],
+      "kind": "exe",
+      "url": "https://download.lenovo.com/pccbbs/thinkvantage_en/system_update_5.08.04.85.exe",
+      "latestFrom": {
+        "winget": "Lenovo.SystemUpdate"
+      },
+      "allowedHosts": [
+        "download.lenovo.com"
+      ],
+      "allowedPathPrefixes": {
+        "download.lenovo.com": [
+          "/pccbbs/"
+        ]
+      },
+      "signer": "Lenovo",
+      "silentArgs": [
+        "/VERYSILENT",
+        "/SUPPRESSMSGBOXES",
+        "/NORESTART"
+      ],
+      "okExitCodes": [
+        0
+      ],
+      "installedMatch": [
+        "^Lenovo System Update"
+      ],
+      "openHint": "Άνοιξε το «System Update» από το μενού Έναρξη και πάτα «Get new updates»: δείχνει τους drivers και το BIOS για το δικό σου μοντέλο.",
+      "supportUrl": "https://pcsupport.lenovo.com/",
+      "license": "Lenovo (δωρεάν εργαλείο)",
+      "commercialUseFree": true,
+      "mayOfferBios": true,
+      "verified": {
+        "signer": "Lenovo",
+        "sha256": "4f044c4a1cece3fe4be22408da7e1d8e8338eeaae4491ce18fdaa5b655dc9585"
+      }
+    },
+    {
+      "id": "dt-dell-dcu",
+      "name": "Dell Command | Update",
+      "vendor": "Dell",
+      "role": "oem",
+      "match": {
+        "systemMakers": [
+          "^Dell\\b"
+        ]
+      },
+      "platforms": [
+        "pc"
+      ],
+      "kind": "exe",
+      "latestFrom": {
+        "winget": "Dell.CommandUpdate.Universal"
+      },
+      "allowedHosts": [
+        "dl.dell.com",
+        "downloads.dell.com"
+      ],
+      "signer": "Dell Inc",
+      "silentArgs": [
+        "/s"
+      ],
+      "okExitCodes": [
+        0,
+        2,
+        3010
+      ],
+      "installedMatch": [
+        "^Dell Command \\| Update"
+      ],
+      "requires": [
+        "pr-dotnet-desktop-8"
+      ],
+      "openHint": "Άνοιξε το «Dell Command | Update» από το μενού Έναρξη και πάτα «Check»: δείχνει τους drivers και το BIOS για το δικό σου μοντέλο.",
+      "supportUrl": "https://www.dell.com/support/home/",
+      "license": "Dell (δωρεάν εργαλείο)",
+      "commercialUseFree": true,
+      "mayOfferBios": true,
+      "url": "https://dl.dell.com/FOLDER14424601M/1/Dell-Command-Update-Windows-Universal-Application_FGK9X_WIN64_5.7.0_A00.EXE"
+    },
+    {
+      "id": "dt-hp-hpsa",
+      "name": "HP Support Assistant",
+      "vendor": "HP",
+      "role": "oem",
+      "match": {
+        "systemMakers": [
+          "^(HP|Hewlett-Packard)\\b(?! Enterprise)"
+        ]
+      },
+      "platforms": [
+        "pc"
+      ],
+      "kind": "exe",
+      "source": "manual",
+      "manualPage": "https://support.hp.com/us-en/help/hp-support-assistant",
+      "manualHint": "Πάτα «Download HP Support Assistant» στη σελίδα της HP· το αρχείο είναι .exe.",
+      "manualDomains": [
+        "hp.com"
+      ],
+      "fileKinds": [
+        "exe"
+      ],
+      "install": "interactive",
+      "interactiveHint": "Στον οδηγό της HP πάτα «Next», αποδέξου την άδεια και πάτα «Install». Αν προτείνει επιπλέον προγράμματα ή εγγραφή, μπορείς να τα παραλείψεις.",
+      "allowedHosts": [
+        "ftp.hp.com",
+        "ftp.ext.hp.com"
+      ],
+      "signer": "HP Inc.",
+      "silentArgs": [],
+      "okExitCodes": [
+        0
+      ],
+      "installedMatch": [
+        "^HP Support Assistant"
+      ],
+      "mayOfferBios": true,
+      "openHint": "Άνοιξε το «HP Support Assistant» από το μενού Έναρξη και πάτα «Έλεγχος για ενημερώσεις»: δείχνει τους drivers για το δικό σου μοντέλο.",
+      "supportUrl": "https://support.hp.com/drivers",
+      "license": "HP (δωρεάν εργαλείο)",
+      "commercialUseFree": true
+    },
+    {
+      "id": "dt-dell-dsu",
+      "name": "Dell System Update",
+      "vendor": "Dell",
+      "role": "oem",
+      "match": {
+        "systemMakers": [
+          "^Dell\\b"
+        ]
+      },
+      "platforms": [
+        "server"
+      ],
+      "kind": "exe",
+      "latestFrom": {
+        "winget": "Dell.SystemUpdate"
+      },
+      "allowedHosts": [
+        "dl.dell.com",
+        "downloads.dell.com"
+      ],
+      "signer": "Dell Inc",
+      "silentArgs": [
+        "/s"
+      ],
+      "okExitCodes": [
+        0,
+        2
+      ],
+      "installedMatch": [
+        "^Dell (EMC )?System Update"
+      ],
+      "mayOfferBios": true,
+      "openHint": "Άνοιξε PowerShell ως διαχειριστής και γράψε dsu: δείχνει τους drivers και το firmware του server· διάλεξε τι θα μπει· το firmware/BIOS θέλει επανεκκίνηση του server, οπότε κάν' το εκτός ωραρίου.",
+      "supportUrl": "https://www.dell.com/support/home/",
+      "license": "Dell (δωρεάν εργαλείο)",
+      "commercialUseFree": true,
+      "url": "https://downloads.dell.com/FOLDER15213121M/1/Systems-Management_Application_RDVR3_WN64_2.3.0.2_A00.EXE"
+    },
+    {
+      "id": "dt-lenovo-lxce",
+      "name": "Lenovo XClarity Essentials UpdateXpress",
+      "vendor": "Lenovo",
+      "role": "oem",
+      "match": {
+        "systemMakers": [
+          "^LENOVO\\b"
+        ]
+      },
+      "platforms": [
+        "server"
+      ],
+      "kind": "exe",
+      "source": "guide",
+      "guideSteps": [
+        "Στη σελίδα της Lenovo κατέβασε το «XClarity Essentials UpdateXpress» για Windows (https://support.lenovo.com/us/en/solutions/ht115051-lenovo-xclarity-essentials-updatexpress).",
+        "Αποσυμπίεσε το αρχείο και άνοιξε το UpdateXpress ως διαχειριστής.",
+        "Διάλεξε «Update the local server», μετά «Check the Lenovo support web site» και τον τύπο του server.",
+        "Στη λίστα διάλεξε τι θα μπει· το firmware/UEFI θέλει επανεκκίνηση του server, οπότε γίνεται εκτός ωραρίου."
+      ],
+      "allowedHosts": [
+        "support.lenovo.com"
+      ],
+      "signer": "Lenovo",
+      "silentArgs": [],
+      "okExitCodes": [
+        0
+      ],
+      "installedMatch": [
+        "^Lenovo XClarity"
+      ],
+      "mayOfferBios": true,
+      "openHint": "Άνοιξε το UpdateXpress και διάλεξε τι θα μπει (το firmware εκτός ωραρίου).",
+      "supportUrl": "https://datacentersupport.lenovo.com/",
+      "license": "Lenovo (δωρεάν εργαλείο)",
+      "commercialUseFree": true
+    },
+    {
+      "id": "dt-hpe-spp",
+      "name": "HPE Service Pack for ProLiant",
+      "vendor": "HPE",
+      "role": "oem",
+      "match": {
+        "systemMakers": [
+          "^(HPE|Hewlett Packard Enterprise)\\b",
+          "^HP$"
+        ]
+      },
+      "platforms": [
+        "server"
+      ],
+      "kind": "exe",
+      "source": "guide",
+      "guideSteps": [
+        "Το Service Pack for ProLiant κατεβαίνει από τη σελίδα της HPE με λογαριασμό HPE και ενεργή εγγύηση/σύμβαση του server (https://www.hpe.com/servers/spp/download).",
+        "Έλεγξε το αρχείο ISO με το αποτύπωμα (checksum) που δίνει η ίδια σελίδα πριν το χρησιμοποιήσεις.",
+        "Τοποθέτησέ το στον server (π.χ. μέσω iLO ή ως δίσκο) και τρέξε το «launch_sum».",
+        "Στο Smart Update Manager διάλεξε «Localhost Guided Update» και διάλεξε τι θα μπει· το firmware θέλει επανεκκίνηση του server, οπότε γίνεται εκτός ωραρίου."
+      ],
+      "allowedHosts": [
+        "www.hpe.com"
+      ],
+      "signer": "Hewlett Packard Enterprise Company",
+      "silentArgs": [],
+      "okExitCodes": [
+        0
+      ],
+      "installedMatch": [
+        "^HPE Smart Update Manager"
+      ],
+      "mayOfferBios": true,
+      "openHint": "Τρέξε το Smart Update Manager (το firmware εκτός ωραρίου).",
+      "supportUrl": "https://support.hpe.com/",
+      "license": "HPE (με σύμβαση υποστήριξης)",
+      "commercialUseFree": true
+    },
+    {
+      "id": "dt-intel-dsa",
+      "name": "Intel Driver & Support Assistant",
+      "vendor": "Intel",
+      "role": "chip",
+      "match": {
+        "pciVendors": [
+          "8086"
+        ]
+      },
+      "platforms": [
+        "pc"
+      ],
+      "kind": "exe",
+      "url": "https://dsadata.intel.com/installer",
+      "allowedHosts": [
+        "dsadata.intel.com",
+        "downloadmirror.intel.com"
+      ],
+      "signer": "Intel Corporation",
+      "silentArgs": [
+        "/install",
+        "/quiet",
+        "/norestart"
+      ],
+      "okExitCodes": [
+        0,
+        1641,
+        3010
+      ],
+      "installedMatch": [
+        "^Intel.{0,4} Driver (&|and) Support Assistant"
+      ],
+      "openHint": "Άνοιξε το «Intel Driver & Support Assistant» από το μενού Έναρξη: ανοίγει μια σελίδα της Intel με τους drivers που προτείνει για τα κομμάτια Intel του υπολογιστή.",
+      "supportUrl": "https://www.intel.com/content/www/us/en/support/detect.html",
+      "license": "Intel (δωρεάν εργαλείο)",
+      "commercialUseFree": true,
+      "verified": {
+        "signer": "Intel Corporation",
+        "sha256": "2fd7c01b67f8ef9d7c7687591cb651c80542f9c62fe9d41c3fae359c532bd59d"
+      }
+    },
+    {
+      "id": "dt-nvidia-app",
+      "name": "NVIDIA App",
+      "vendor": "NVIDIA",
+      "role": "chip",
+      "match": {
+        "pciVendors": [
+          "10de"
+        ]
+      },
+      "platforms": [
+        "pc"
+      ],
+      "kind": "exe",
+      "url": "https://us.download.nvidia.com/nvapp/client/11.0.8.299/NVIDIA_app_v11.0.8.299.exe",
+      "latestFrom": {
+        "page": "https://www.nvidia.com/en-us/software/nvidia-app/",
+        "regex": "https://us\\.download\\.nvidia\\.com/nvapp/client/[0-9.]{3,20}/NVIDIA_app_v[0-9.]{3,20}\\.exe"
+      },
+      "allowedHosts": [
+        "us.download.nvidia.com"
+      ],
+      "allowedPathPrefixes": {
+        "us.download.nvidia.com": [
+          "/nvapp/"
+        ]
+      },
+      "signer": "NVIDIA Corporation",
+      "silentArgs": [
+        "-s"
+      ],
+      "okExitCodes": [
+        0
+      ],
+      "installedMatch": [
+        "^NVIDIA app\\b"
+      ],
+      "openHint": "Άνοιξε το «NVIDIA App» από το μενού Έναρξη και πήγαινε στο «Drivers»: δείχνει τον driver της κάρτας γραφικών NVIDIA.",
+      "supportUrl": "https://www.nvidia.com/en-us/drivers/",
+      "license": "NVIDIA (δωρεάν εργαλείο)",
+      "commercialUseFree": true,
+      "verified": {
+        "signer": "NVIDIA Corporation",
+        "sha256": "df54c76346a8c4b3d9cc2d65b31d92e68bc0fef73ba0a775ddb53264d7ee75d6"
+      }
+    },
+    {
+      "id": "dt-amd-software",
+      "name": "AMD Software: Adrenalin Edition",
+      "vendor": "AMD",
+      "role": "chip",
+      "match": {
+        "pciVendors": [
+          "1002"
+        ]
+      },
+      "platforms": [
+        "pc"
+      ],
+      "kind": "exe",
+      "source": "manual",
+      "manualPage": "https://www.amd.com/en/support/download/drivers.html",
+      "manualHint": "Πάτα «Download Windows Drivers» (το εργαλείο αυτόματης αναγνώρισης της AMD) ή διάλεξε την κάρτα σου και κατέβασε το «AMD Software: Adrenalin Edition».",
+      "manualDomains": [
+        "amd.com"
+      ],
+      "fileKinds": [
+        "exe"
+      ],
+      "autoTry": {
+        "page": "https://www.amd.com/en/support/download/drivers.html",
+        "regex": "https://drivers\\.amd\\.com/drivers/installer/[A-Za-z0-9_./\\-]{5,120}\\.exe"
+      },
+      "install": "interactive",
+      "interactiveHint": "Στο πρόγραμμα της AMD πάτα «Install». Αν ρωτήσει, η «Driver Only» επιλογή βάζει μόνο τον driver χωρίς επιπλέον εφαρμογές.",
+      "allowedHosts": [
+        "drivers.amd.com"
+      ],
+      "signer": "Advanced Micro Devices, Inc.",
+      "silentArgs": [],
+      "okExitCodes": [
+        0
+      ],
+      "installedMatch": [
+        "^AMD Software",
+        "^AMD Radeon Software"
+      ],
+      "openHint": "Άνοιξε το «AMD Software» από το μενού Έναρξη για επόμενες ενημερώσεις του driver.",
+      "supportUrl": "https://www.amd.com/en/support/download/drivers.html",
+      "license": "AMD (δωρεάν εργαλείο)",
+      "commercialUseFree": true
+    },
+    {
+      "id": "dt-vmware-tools",
+      "name": "VMware Tools",
+      "vendor": "VMware",
+      "role": "vm",
+      "match": {
+        "systemMakers": [
+          "^VMware"
+        ]
+      },
+      "platforms": [
+        "pc",
+        "server"
+      ],
+      "kind": "exe",
+      "url": "https://packages.vmware.com/tools/releases/latest/windows/x64/VMware-tools-13.1.10-25901045-x64.exe",
+      "latestFrom": {
+        "page": "https://packages.vmware.com/tools/releases/latest/windows/x64/",
+        "regex": "VMware-tools-[0-9.]{3,20}-[0-9]{5,12}-x64\\.exe"
+      },
+      "allowedHosts": [
+        "packages.vmware.com"
+      ],
+      "allowedPathPrefixes": {
+        "packages.vmware.com": [
+          "/tools/releases/"
+        ]
+      },
+      "signer": "Broadcom Inc.",
+      "silentArgs": [
+        "/S",
+        "/v",
+        "/qn",
+        "REBOOT=R"
+      ],
+      "okExitCodes": [
+        0,
+        3010
+      ],
+      "installedMatch": [
+        "^VMware Tools"
+      ],
+      "openHint": "Τα VMware Tools βάζουν μόνα τους τους drivers του εικονικού μηχανήματος· χρειάζεται επανεκκίνηση.",
+      "supportUrl": "https://knowledge.broadcom.com/",
+      "license": "VMware (δωρεάν)",
+      "commercialUseFree": true
+    },
+    {
+      "id": "dt-virtio",
+      "name": "VirtIO drivers (KVM/Proxmox)",
+      "vendor": "Red Hat",
+      "role": "vm",
+      "match": {
+        "systemMakers": [
+          "^QEMU",
+          "^Red Hat",
+          "^oVirt",
+          "^Nutanix"
+        ]
+      },
+      "platforms": [
+        "pc",
+        "server"
+      ],
+      "kind": "msi",
+      "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/latest-virtio/virtio-win-gt-x64.msi",
+      "allowedHosts": [
+        "fedorapeople.org"
+      ],
+      "allowedPathPrefixes": {
+        "fedorapeople.org": [
+          "/groups/virt/virtio-win/"
+        ]
+      },
+      "signer": "Red Hat, Inc.",
+      "silentArgs": [
+        "/qn",
+        "/norestart",
+        "ADDLOCAL=ALL"
+      ],
+      "okExitCodes": [
+        0,
+        3010
+      ],
+      "installedMatch": [
+        "^Virtio-win"
+      ],
+      "openHint": "Οι drivers VirtIO μπαίνουν μόνοι τους· μετά την επανεκκίνηση οι εικονικές συσκευές δουλεύουν κανονικά.",
+      "supportUrl": "https://github.com/virtio-win/virtio-win-pkg-scripts",
+      "license": "GPL-2.0/BSD-3-Clause",
+      "commercialUseFree": true
+    }
+  ],
+  "vendorSupport": [
+    {
+      "id": "vs-amd",
+      "name": "AMD",
+      "pciVendors": [
+        "1002",
+        "1022"
+      ],
+      "url": "https://www.amd.com/en/support/download/drivers.html"
+    },
+    {
+      "id": "vs-realtek",
+      "name": "Realtek",
+      "pciVendors": [
+        "10ec"
+      ],
+      "url": "https://www.realtek.com/"
+    },
+    {
+      "id": "vs-intel",
+      "name": "Intel",
+      "pciVendors": [
+        "8086"
+      ],
+      "url": "https://www.intel.com/content/www/us/en/support/detect.html"
+    },
+    {
+      "id": "vs-nvidia",
+      "name": "NVIDIA",
+      "pciVendors": [
+        "10de"
+      ],
+      "url": "https://www.nvidia.com/en-us/drivers/"
+    },
+    {
+      "id": "vs-hpe",
+      "name": "HPE",
+      "pciVendors": [],
+      "systemMakers": [
+        "^(HPE|Hewlett Packard Enterprise)\\b"
+      ],
+      "url": "https://support.hpe.com/"
+    },
+    {
+      "id": "vs-hp",
+      "name": "HP",
+      "pciVendors": [
+        "103c"
+      ],
+      "systemMakers": [
+        "^(HP|Hewlett)"
+      ],
+      "url": "https://support.hp.com/drivers"
+    },
+    {
+      "id": "vs-dell",
+      "name": "Dell",
+      "pciVendors": [
+        "1028"
+      ],
+      "systemMakers": [
+        "^Dell\\b"
+      ],
+      "url": "https://www.dell.com/support/home/"
+    },
+    {
+      "id": "vs-lenovo",
+      "name": "Lenovo",
+      "pciVendors": [
+        "17aa"
+      ],
+      "systemMakers": [
+        "^LENOVO\\b"
+      ],
+      "url": "https://pcsupport.lenovo.com/"
+    },
+    {
+      "id": "vs-asus",
+      "name": "ASUS",
+      "pciVendors": [
+        "1043"
+      ],
+      "systemMakers": [
+        "^ASUS"
+      ],
+      "url": "https://www.asus.com/support/download-center/"
+    },
+    {
+      "id": "vs-acer",
+      "name": "Acer",
+      "pciVendors": [
+        "1025"
+      ],
+      "systemMakers": [
+        "^Acer\\b"
+      ],
+      "url": "https://www.acer.com/us-en/support/drivers-and-manuals"
+    },
+    {
+      "id": "vs-gigabyte",
+      "name": "Gigabyte",
+      "pciVendors": [
+        "1458"
+      ],
+      "systemMakers": [
+        "^Gigabyte"
+      ],
+      "url": "https://www.gigabyte.com/Support"
+    },
+    {
+      "id": "vs-msi",
+      "name": "MSI",
+      "pciVendors": [
+        "1462"
+      ],
+      "systemMakers": [
+        "^Micro-Star"
+      ],
+      "url": "https://www.msi.com/support/download"
+    },
+    {
+      "id": "vs-asrock",
+      "name": "ASRock",
+      "pciVendors": [
+        "1849"
+      ],
+      "systemMakers": [
+        "^ASRock"
+      ],
+      "url": "https://www.asrock.com/support/download.asp"
+    },
+    {
+      "id": "vs-supermicro",
+      "name": "Supermicro",
+      "pciVendors": [
+        "15d9"
+      ],
+      "systemMakers": [
+        "^Supermicro"
+      ],
+      "url": "https://www.supermicro.com/en/support/resources/downloadcenter"
+    },
+    {
+      "id": "vs-broadcom",
+      "name": "Broadcom",
+      "pciVendors": [
+        "14e4"
+      ],
+      "url": "https://www.broadcom.com/support/download-search"
+    },
+    {
+      "id": "vs-qualcomm",
+      "name": "Qualcomm Atheros",
+      "pciVendors": [
+        "168c",
+        "17cb"
+      ],
+      "url": "https://www.qualcomm.com/support"
+    },
+    {
+      "id": "vs-mediatek",
+      "name": "MediaTek",
+      "pciVendors": [
+        "14c3"
+      ],
+      "url": "https://www.mediatek.com/"
+    }
+  ],
+  "prerequisites": [
+    {
+      "id": "pr-dotnet-desktop-8",
+      "name": ".NET Desktop Runtime 8 (Microsoft)",
+      "kind": "exe",
+      "url": "https://aka.ms/dotnet/8.0/windowsdesktop-runtime-win-x64.exe",
+      "allowedHosts": [
+        "aka.ms",
+        "builds.dotnet.microsoft.com",
+        "download.visualstudio.microsoft.com",
+        "dotnetcli.azureedge.net",
+        "dotnetcli.blob.core.windows.net"
+      ],
+      "signer": "Microsoft Corporation",
+      "silentArgs": [
+        "/install",
+        "/quiet",
+        "/norestart"
+      ],
+      "okExitCodes": [
+        0,
+        1641,
+        3010
+      ],
+      "detect": {
+        "dotnetDesktop": 8
+      },
+      "license": "MIT",
+      "commercialUseFree": true
+    }
+  ],
+  "systemTools": [
+    {
+      "id": "st-win11-assistant",
+      "name": "Βοηθός εγκατάστασης Windows 11 (Microsoft)",
+      "kind": "exe",
+      "url": "https://go.microsoft.com/fwlink/?linkid=2171764",
+      "allowedHosts": [
+        "go.microsoft.com",
+        "download.microsoft.com"
+      ],
+      "signer": "Microsoft Corporation",
+      "silentArgs": [
+        "/QuietInstall",
+        "/SkipEULA",
+        "/Auto",
+        "Upgrade",
+        "/NoRestartUI"
+      ],
+      "okExitCodes": [
+        0,
+        3010
+      ],
+      "license": "Microsoft (δωρεάν)",
+      "commercialUseFree": true,
+      "verified": {
+        "signer": "Microsoft Corporation",
+        "sha256": "a54d847bc7da71e7e291ba321c80cf6e2f0345b20e399f11670378912d0db14a"
+      }
+    }
   ]
 }
