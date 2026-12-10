@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "note": "Κατάλογος λογισμικού (Κανόνας 17/21). Ένα ΚΟΙΝΟ αρχείο για ιδιώτες και επιχειρήσεις: μόνο εγγραφές δωρεάν και για επιχειρήσεις. Η ΛΙΣΤΑ εγγραφών είναι seed που εγκρίνεται σε κάθε έκδοση· τα στοιχεία (URL, άδεια, ενεργό project, λήξη υποστήριξης, υπογραφή installers) ανανεώνονται αυτόματα από το workflow catalogs.yml. Εγγραφή με suspended:true παραλείπεται από τον agent.",
   "categories": [
     {
@@ -2528,7 +2528,7 @@
       ],
       "url": "https://www.acer.com/us-en/support/drivers-and-manuals",
       "suspended": true,
-      "suspendedReason": "url: An error occurred while sending the request."
+      "suspendedReason": "url: The request was canceled due to the configured HttpClient.Timeout of 30 seconds elapsing."
     },
     {
       "id": "vs-gigabyte",
