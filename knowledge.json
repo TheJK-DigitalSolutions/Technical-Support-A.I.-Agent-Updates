@@ -1,15 +1,27 @@
 {
   "schemaVersion": 2,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "entries": [
     {
       "area": "ANTIVIRUS",
       "subarea": "events",
       "symptom": "ransomware_block",
-      "reports": 1,
+      "reports": 3,
       "installs": 1,
-      "fixed": 0,
+      "fixed": 1,
       "actions": [
+        {
+          "name": "cmd:get-winevent",
+          "reports": 3,
+          "installs": 1,
+          "fixed": 1
+        },
+        {
+          "name": "pb:cfa-allow-app",
+          "reports": 3,
+          "installs": 1,
+          "fixed": 1
+        },
         {
           "name": "cmd:get-authenticodesignature",
           "reports": 1,
@@ -29,12 +41,6 @@
           "fixed": 0
         },
         {
-          "name": "cmd:get-winevent",
-          "reports": 1,
-          "installs": 1,
-          "fixed": 0
-        },
-        {
           "name": "cmd:start-mpscan",
           "reports": 1,
           "installs": 1,
@@ -42,12 +48,6 @@
         },
         {
           "name": "cmd:update-mpsignature",
-          "reports": 1,
-          "installs": 1,
-          "fixed": 0
-        },
-        {
-          "name": "pb:cfa-allow-app",
           "reports": 1,
           "installs": 1,
           "fixed": 0
@@ -61,16 +61,17 @@
       ],
       "dist": {
         "machine_hardware": {
-          "physical": 1
+          "physical": 3
         },
         "machine_role": {
-          "server": 1
+          "server": 3
         },
         "severity": {
-          "critical": 1
+          "critical": 2,
+          "warning": 1
         },
         "windows_build": {
-          "17763": 1
+          "17763": 3
         }
       },
       "conclusions": {
@@ -93,10 +94,10 @@
         },
         {
           "name": "pb:cfa-allow-app",
-          "reports": 1,
+          "reports": 3,
           "installs": 1,
           "declined": 0,
-          "fixed": 0
+          "fixed": 1
         },
         {
           "name": "pb:defender-remove",
