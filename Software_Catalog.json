@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-22",
   "note": "Κατάλογος λογισμικού (Κανόνας 17/21). Ένα ΚΟΙΝΟ αρχείο για ιδιώτες και επιχειρήσεις: μόνο εγγραφές δωρεάν και για επιχειρήσεις. Η ΛΙΣΤΑ εγγραφών είναι seed που εγκρίνεται σε κάθε έκδοση· τα στοιχεία (URL, άδεια, ενεργό project, λήξη υποστήριξης, υπογραφή installers) ανανεώνονται αυτόματα από το workflow catalogs.yml. Εγγραφή με suspended:true παραλείπεται από τον agent.",
   "categories": [
     {
@@ -859,7 +859,7 @@
       "commercialUseFree": true,
       "verified": {
         "signer": "Mozilla Corporation",
-        "sha256": "bddeb1a597f3019cb8229393c81b87e9e912f1a9b1ddd2989468ba7ed46bb4a9"
+        "sha256": "5c5920bc40f1bc130adfefa1a97ccf39153f9fac7ebcacbb40788f605a7d7b93"
       }
     }
   ],
