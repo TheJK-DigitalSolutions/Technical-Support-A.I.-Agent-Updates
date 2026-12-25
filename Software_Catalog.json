@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "note": "Κατάλογος λογισμικού (Κανόνας 17/21). Ένα ΚΟΙΝΟ αρχείο για ιδιώτες και επιχειρήσεις: μόνο εγγραφές δωρεάν και για επιχειρήσεις. Η ΛΙΣΤΑ εγγραφών είναι seed που εγκρίνεται σε κάθε έκδοση· τα στοιχεία (URL, άδεια, ενεργό project, λήξη υποστήριξης, υπογραφή installers) ανανεώνονται αυτόματα από το workflow catalogs.yml. Εγγραφή με suspended:true παραλείπεται από τον agent.",
   "categories": [
     {
@@ -200,6 +200,7 @@
       "url": "https://www.libreoffice.org/download/download-libreoffice/",
       "license": "MPL-2.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable"
     },
     {
@@ -209,6 +210,7 @@
       "url": "https://www.onlyoffice.com/download-desktop.aspx",
       "license": "AGPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "ONLYOFFICE/DesktopEditors"
@@ -221,6 +223,7 @@
       "url": "https://www.gimp.org/downloads/",
       "license": "GPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable"
     },
     {
@@ -230,6 +233,7 @@
       "url": "https://krita.org/en/download/",
       "license": "GPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable"
     },
     {
@@ -239,6 +243,7 @@
       "url": "https://inkscape.org/release/",
       "license": "GPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable"
     },
     {
@@ -248,6 +253,7 @@
       "url": "https://kdenlive.org/download/",
       "license": "GPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable"
     },
     {
@@ -257,6 +263,7 @@
       "url": "https://shotcut.org/download/",
       "license": "GPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "mltframework/shotcut"
@@ -269,6 +276,7 @@
       "url": "https://www.openshot.org/download/",
       "license": "GPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "OpenShot/openshot-qt"
@@ -281,6 +289,7 @@
       "url": "https://www.sumatrapdfreader.org/download-free-pdf-viewer",
       "license": "GPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "sumatrapdfreader/sumatrapdf"
@@ -293,6 +302,7 @@
       "url": "https://pdfsam.org/download-pdfsam-basic/",
       "license": "AGPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "torakiki/pdfsam"
@@ -305,6 +315,7 @@
       "url": "https://www.7-zip.org/download.html",
       "license": "LGPL-2.1",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable"
     },
     {
@@ -314,6 +325,7 @@
       "url": "https://peazip.github.io/",
       "license": "LGPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "peazip/PeaZip"
@@ -326,6 +338,7 @@
       "url": "https://github.com/M2Team/NanaZip",
       "license": "MIT",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "M2Team/NanaZip"
@@ -338,6 +351,7 @@
       "url": "https://www.firefox.com/",
       "license": "MPL-2.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable"
     },
     {
@@ -347,6 +361,7 @@
       "url": "https://brave.com/download/",
       "license": "MPL-2.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "brave/brave-browser"
@@ -359,6 +374,7 @@
       "url": "https://librewolf.net/installation/windows/",
       "license": "MPL-2.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable"
     },
     {
@@ -368,6 +384,7 @@
       "url": "https://www.thunderbird.net/",
       "license": "MPL-2.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable"
     },
     {
@@ -377,6 +394,7 @@
       "url": "https://www.videolan.org/vlc/download-windows.html",
       "license": "GPL-2.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable"
     },
     {
@@ -386,6 +404,7 @@
       "url": "https://mpv.io/installation/",
       "license": "GPL-2.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "mpv-player/mpv"
@@ -398,6 +417,7 @@
       "url": "https://mpc-be.org/",
       "license": "GPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable"
     },
     {
@@ -407,6 +427,7 @@
       "url": "https://www.audacityteam.org/download/",
       "license": "GPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "audacity/audacity"
@@ -419,6 +440,7 @@
       "url": "https://obsproject.com/download",
       "license": "GPL-2.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "obsproject/obs-studio"
@@ -431,6 +453,7 @@
       "url": "https://getsharex.com/downloads",
       "license": "GPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "ShareX/ShareX"
@@ -443,6 +466,7 @@
       "url": "https://notepad-plus-plus.org/downloads/",
       "license": "GPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "notepad-plus-plus/notepad-plus-plus"
@@ -455,6 +479,7 @@
       "url": "https://code.visualstudio.com/download",
       "license": "MIT",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "microsoft/vscode"
@@ -467,6 +492,7 @@
       "url": "https://vscodium.com/",
       "license": "MIT",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "VSCodium/vscodium"
@@ -479,6 +505,7 @@
       "url": "https://keepassxc.org/download/",
       "license": "GPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "keepassxreboot/keepassxc"
@@ -491,6 +518,7 @@
       "url": "https://bitwarden.com/download/",
       "license": "GPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "bitwarden/clients"
@@ -503,6 +531,7 @@
       "url": "https://keepass.info/download.html",
       "license": "GPL-2.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable"
     },
     {
@@ -512,6 +541,7 @@
       "url": "https://www.freecad.org/downloads.php",
       "license": "LGPL-2.1",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "FreeCAD/FreeCAD"
@@ -524,6 +554,7 @@
       "url": "https://librecad.org/",
       "license": "GPL-2.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "source": {
         "github": "LibreCAD/LibreCAD"
@@ -536,6 +567,7 @@
       "name": "CrystalDiskInfo",
       "license": "MIT",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "triggers": [
         "DISK",
@@ -551,6 +583,7 @@
       "name": "WinDirStat",
       "license": "GPL-3.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "triggers": [
         "DISK"
@@ -565,6 +598,7 @@
       "name": "LibreHardwareMonitor",
       "license": "MPL-2.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "triggers": [
         "TEMPERATURE",
@@ -582,6 +616,7 @@
       "name": "Autoruns (Sysinternals)",
       "license": "Microsoft Sysinternals",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "triggers": [
         "SCHEDULED_TASK_FAILED",
@@ -595,6 +630,7 @@
       "name": "Windows Memory Diagnostic (ενσωματωμένο)",
       "license": "Microsoft Windows",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "triggers": [
         "RAM"
@@ -606,6 +642,7 @@
       "name": "Reliability Monitor (ενσωματωμένο)",
       "license": "Microsoft Windows",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "maturity": "stable",
       "triggers": [
         "CRASH",
@@ -658,6 +695,7 @@
       "runtime": true,
       "license": "GPL-2.0 with Classpath Exception",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "verified": {
         "signer": "Eclipse Foundation",
         "sha256": "595e113a6e208b032c092c23c5527fc811ba9cf7e7d5fe61184ec7a163a305bc"
@@ -706,6 +744,7 @@
       "runtime": true,
       "license": "GPL-2.0 with Classpath Exception",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "verified": {
         "signer": "Eclipse Foundation",
         "sha256": "e2b1104ddacaaf3482482ca3b7a52729b89cd51d074eb35173daf8c1133b66c5"
@@ -754,6 +793,7 @@
       "runtime": true,
       "license": "GPL-2.0 with Classpath Exception",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "verified": {
         "signer": "Eclipse Foundation",
         "sha256": "89a157f3e24fc4ef1e0783460a54d24669e2d779c6dc0f3b12b6ea1c7662dc9c"
@@ -802,6 +842,7 @@
       "runtime": true,
       "license": "GPL-2.0 with Classpath Exception",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "verified": {
         "signer": "Eclipse Foundation",
         "sha256": "edd761b200d7896fc40382bc14c3e077c3d4d3011682157d4db6f487e2bce081"
@@ -857,6 +898,7 @@
       "runtime": false,
       "license": "MPL-2.0",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "verified": {
         "signer": "Mozilla Corporation",
         "sha256": "5c5920bc40f1bc130adfefa1a97ccf39153f9fac7ebcacbb40788f605a7d7b93"
@@ -1977,6 +2019,7 @@
       "supportUrl": "https://pcsupport.lenovo.com/",
       "license": "Lenovo (δωρεάν εργαλείο)",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "mayOfferBios": true,
       "verified": {
         "signer": "Lenovo",
@@ -2023,7 +2066,19 @@
       "supportUrl": "https://www.dell.com/support/home/",
       "license": "Dell (δωρεάν εργαλείο)",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "mayOfferBios": true,
+      "cli": {
+        "kind": "dell-dcu",
+        "paths": [
+          "Dell\\CommandUpdate\\dcu-cli.exe"
+        ],
+        "signers": [
+          "Dell Technologies Inc.",
+          "Dell Inc",
+          "Dell Inc."
+        ]
+      },
       "url": "https://dl.dell.com/FOLDER14424601M/1/Dell-Command-Update-Windows-Universal-Application_FGK9X_WIN64_5.7.0_A00.EXE",
       "verified": {
         "signer": "Dell Technologies Inc.",
@@ -2071,7 +2126,69 @@
       "openHint": "Άνοιξε το «HP Support Assistant» από το μενού Έναρξη και πάτα «Έλεγχος για ενημερώσεις»: δείχνει τους drivers για το δικό σου μοντέλο.",
       "supportUrl": "https://support.hp.com/drivers",
       "license": "HP (δωρεάν εργαλείο)",
-      "commercialUseFree": true
+      "commercialUseFree": true,
+      "privateUseFree": true
+    },
+    {
+      "id": "dt-hp-hpia",
+      "name": "HP Image Assistant",
+      "vendor": "HP",
+      "role": "oem",
+      "match": {
+        "systemMakers": [
+          "^(HP|Hewlett-Packard)\\b(?! Enterprise)"
+        ],
+        "systemModels": [
+          "\\b(EliteBook|EliteDesk|EliteOne|Elite|ProBook|ProDesk|ProOne|Pro|ZBook|Engage)\\b",
+          "\\bZ\\d{1,3}\\b.*Workstation"
+        ]
+      },
+      "platforms": [
+        "pc"
+      ],
+      "kind": "exe",
+      "latestFrom": {
+        "winget": "HP.ImageAssistant"
+      },
+      "allowedHosts": [
+        "hpia.hpcloud.hp.com",
+        "ftp.hp.com",
+        "ftp.ext.hp.com"
+      ],
+      "signer": "HP Inc.",
+      "silentArgs": [
+        "/s",
+        "/e"
+      ],
+      "extractDir": "HP Image Assistant",
+      "okExitCodes": [
+        0,
+        1168
+      ],
+      "installedMatch": [
+        "^HP Image Assistant"
+      ],
+      "cli": {
+        "kind": "hp-hpia",
+        "paths": [
+          "HP Image Assistant\\HPImageAssistant.exe"
+        ],
+        "signers": [
+          "HP Inc.",
+          "HP Inc"
+        ]
+      },
+      "openHint": "Άνοιξε το «HPImageAssistant.exe» από τον φάκελο «HP Image Assistant» των Program Files και πάτα «Analyze»: δείχνει τους drivers και το BIOS για το δικό σου μοντέλο.",
+      "supportUrl": "https://support.hp.com/drivers",
+      "license": "HP (δωρεάν εργαλείο)",
+      "commercialUseFree": true,
+      "privateUseFree": true,
+      "mayOfferBios": true,
+      "url": "https://hpia.hpcloud.hp.com/downloads/hpia/hp-hpia-5.3.7.exe",
+      "verified": {
+        "signer": "HP Inc.",
+        "sha256": "00ae550f04f37f6e42c894eb118431d21f81accf08742c8c02244e758e908b15"
+      }
     },
     {
       "id": "dt-dell-dsu",
@@ -2110,6 +2227,19 @@
       "supportUrl": "https://www.dell.com/support/home/",
       "license": "Dell (δωρεάν εργαλείο)",
       "commercialUseFree": true,
+      "privateUseFree": true,
+      "cli": {
+        "kind": "dell-dsu",
+        "paths": [
+          "Dell\\DELL System Update\\DSU.exe",
+          "Dell\\DELL EMC System Update\\DSU.exe"
+        ],
+        "signers": [
+          "Dell Technologies Inc.",
+          "Dell Inc",
+          "Dell Inc."
+        ]
+      },
       "url": "https://downloads.dell.com/FOLDER15213121M/1/Systems-Management_Application_RDVR3_WN64_2.3.0.2_A00.EXE",
       "verified": {
         "signer": "Dell Technologies Inc.",
@@ -2131,6 +2261,7 @@
       ],
       "kind": "exe",
       "source": "guide",
+      "guideWhy": "Η σελίδα της Lenovo δεν δίνει σταθερή διεύθυνση λήψης που να μπορώ να ελέγξω κάθε φορά, και το εργαλείο αλλάζει firmware σε server: θέλει άνθρωπο που διαλέγει ώρα.",
       "guideSteps": [
         "Στη σελίδα της Lenovo κατέβασε το «XClarity Essentials UpdateXpress» για Windows (https://support.lenovo.com/us/en/solutions/ht115051-lenovo-xclarity-essentials-updatexpress).",
         "Αποσυμπίεσε το αρχείο και άνοιξε το UpdateXpress ως διαχειριστής.",
@@ -2152,46 +2283,8 @@
       "openHint": "Άνοιξε το UpdateXpress και διάλεξε τι θα μπει (το firmware εκτός ωραρίου).",
       "supportUrl": "https://datacentersupport.lenovo.com/",
       "license": "Lenovo (δωρεάν εργαλείο)",
-      "commercialUseFree": true
-    },
-    {
-      "id": "dt-hpe-spp",
-      "name": "HPE Service Pack for ProLiant",
-      "vendor": "HPE",
-      "role": "oem",
-      "match": {
-        "systemMakers": [
-          "^(HPE|Hewlett Packard Enterprise)\\b",
-          "^HP$"
-        ]
-      },
-      "platforms": [
-        "server"
-      ],
-      "kind": "exe",
-      "source": "guide",
-      "guideSteps": [
-        "Το Service Pack for ProLiant κατεβαίνει από τη σελίδα της HPE με λογαριασμό HPE και ενεργή εγγύηση/σύμβαση του server (https://www.hpe.com/servers/spp/download).",
-        "Έλεγξε το αρχείο ISO με το αποτύπωμα (checksum) που δίνει η ίδια σελίδα πριν το χρησιμοποιήσεις.",
-        "Τοποθέτησέ το στον server (π.χ. μέσω iLO ή ως δίσκο) και τρέξε το «launch_sum».",
-        "Στο Smart Update Manager διάλεξε «Localhost Guided Update» και διάλεξε τι θα μπει· το firmware θέλει επανεκκίνηση του server, οπότε γίνεται εκτός ωραρίου."
-      ],
-      "allowedHosts": [
-        "www.hpe.com"
-      ],
-      "signer": "Hewlett Packard Enterprise Company",
-      "silentArgs": [],
-      "okExitCodes": [
-        0
-      ],
-      "installedMatch": [
-        "^HPE Smart Update Manager"
-      ],
-      "mayOfferBios": true,
-      "openHint": "Τρέξε το Smart Update Manager (το firmware εκτός ωραρίου).",
-      "supportUrl": "https://support.hpe.com/",
-      "license": "HPE (με σύμβαση υποστήριξης)",
-      "commercialUseFree": true
+      "commercialUseFree": true,
+      "privateUseFree": true
     },
     {
       "id": "dt-intel-dsa",
@@ -2230,6 +2323,7 @@
       "supportUrl": "https://www.intel.com/content/www/us/en/support/detect.html",
       "license": "Intel (δωρεάν εργαλείο)",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "verified": {
         "signer": "Intel Corporation",
         "sha256": "2fd7c01b67f8ef9d7c7687591cb651c80542f9c62fe9d41c3fae359c532bd59d"
@@ -2276,6 +2370,7 @@
       "supportUrl": "https://www.nvidia.com/en-us/drivers/",
       "license": "NVIDIA (δωρεάν εργαλείο)",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "verified": {
         "signer": "NVIDIA Corporation",
         "sha256": "df54c76346a8c4b3d9cc2d65b31d92e68bc0fef73ba0a775ddb53264d7ee75d6"
@@ -2325,7 +2420,51 @@
       "openHint": "Άνοιξε το «AMD Software» από το μενού Έναρξη για επόμενες ενημερώσεις του driver.",
       "supportUrl": "https://www.amd.com/en/support/download/drivers.html",
       "license": "AMD (δωρεάν εργαλείο)",
-      "commercialUseFree": true
+      "commercialUseFree": true,
+      "privateUseFree": true
+    },
+    {
+      "id": "dt-amd-chipset",
+      "name": "AMD Chipset Software",
+      "vendor": "AMD",
+      "role": "chip",
+      "match": {
+        "pciVendors": [
+          "1022"
+        ]
+      },
+      "platforms": [
+        "pc"
+      ],
+      "kind": "exe",
+      "source": "manual",
+      "manualPage": "https://www.amd.com/en/support/download/drivers.html",
+      "manualHint": "Στη σελίδα drivers της AMD διάλεξε «Chipsets» → την πλατφόρμα της μητρικής σου (π.χ. AMD Socket AM4/AM5) → το chipset → «Submit» και κατέβασε το «AMD Chipset Software». Για παλαιότερες πλατφόρμες που δεν υπάρχουν εκεί, τους drivers τους δίνουν τα Windows Update.",
+      "manualDomains": [
+        "amd.com"
+      ],
+      "fileKinds": [
+        "exe"
+      ],
+      "install": "interactive",
+      "interactiveHint": "Στο πρόγραμμα της AMD αποδέξου την άδεια και πάτα «Install»· στο τέλος μπορεί να ζητήσει επανεκκίνηση.",
+      "allowedHosts": [
+        "drivers.amd.com"
+      ],
+      "signer": "Advanced Micro Devices, Inc.",
+      "silentArgs": [],
+      "okExitCodes": [
+        0
+      ],
+      "installedMatch": [
+        "^AMD Chipset Software"
+      ],
+      "openHint": "Το AMD Chipset Software βάζει τους drivers του chipset κατά την εγκατάσταση· δεν χρειάζεται να το ανοίξεις μετά.",
+      "supportUrl": "https://www.amd.com/en/support/download/drivers.html",
+      "license": "AMD (δωρεάν εργαλείο)",
+      "commercialUseFree": true,
+      "privateUseFree": true,
+      "mayOfferBios": false
     },
     {
       "id": "dt-vmware-tools",
@@ -2373,6 +2512,7 @@
       "supportUrl": "https://knowledge.broadcom.com/",
       "license": "VMware (δωρεάν)",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "verified": {
         "signer": "Broadcom Inc",
         "sha256": "2a5c6f731331c6a6fac2341c8d852637f66e204877f33d58bfec96732310cb8e"
@@ -2397,6 +2537,17 @@
       ],
       "kind": "msi",
       "source": "guide",
+      "guideWhy": "Το αρχείο δίσκου (ISO) δεν έχει δική του ψηφιακή υπογραφή, άρα δεν μπορώ να αποδείξω ότι κατέβηκε γνήσιο. Υπογραφή έχουν οι drivers μέσα του, και αυτούς ελέγχω έναν έναν.",
+      "infOnly": true,
+      "mediaLabel": "virtio-win",
+      "manualPage": "https://github.com/virtio-win/virtio-win-pkg-scripts",
+      "manualHint": "Στην ενότητα «Downloads» κατέβασε το «virtio-win.iso» (stable). Αν δεν υπάρχει ίντερνετ στο εικονικό μηχάνημα, σύνδεσέ το ως δίσκο CD από το Proxmox/KVM: το βρίσκω μόνος μου.",
+      "manualDomains": [
+        "fedorapeople.org"
+      ],
+      "fileKinds": [
+        "iso"
+      ],
       "guideSteps": [
         "Κατέβασε το «virtio-win.iso» (σταθερή έκδοση) από την επίσημη σελίδα του έργου: https://github.com/virtio-win/virtio-win-pkg-scripts (ενότητα «Downloads»).",
         "Δεξί κλικ στο ISO → «Προσάρτηση» (Mount): ανοίγει σαν δίσκος.",
@@ -2427,10 +2578,511 @@
       "openHint": "Οι drivers VirtIO μπαίνουν μόνοι τους· μετά την επανεκκίνηση οι εικονικές συσκευές δουλεύουν κανονικά.",
       "supportUrl": "https://github.com/virtio-win/virtio-win-pkg-scripts",
       "license": "GPL-2.0/BSD-3-Clause",
-      "commercialUseFree": true
+      "commercialUseFree": true,
+      "privateUseFree": true
+    },
+    {
+      "id": "dt-asus-driverhub",
+      "biosOnly": true,
+      "name": "ASUS DriverHub",
+      "vendor": "ASUS",
+      "role": "oem",
+      "match": {
+        "systemMakers": [
+          "^ASUSTeK\\b",
+          "^ASUS\\b"
+        ]
+      },
+      "platforms": [
+        "pc",
+        "server"
+      ],
+      "kind": "exe",
+      "source": "manual",
+      "manualPage": "https://www.asus.com/support/faq/1053934/",
+      "manualHint": "Στη σελίδα της ASUS, στις ερωτήσεις (Q1) πάτα τον σύνδεσμο λήψης του DriverHub· αν η μητρική σου δεν υποστηρίζει DriverHub (παλαιότερα μοντέλα), η ενημέρωση BIOS γίνεται από τον τεχνικό.",
+      "manualDomains": [
+        "asus.com"
+      ],
+      "fileKinds": [
+        "exe",
+        "zip"
+      ],
+      "install": "interactive",
+      "interactiveHint": "Στον οδηγό εγκατάστασης πάτα «Next», αποδέξου την άδεια και πάτα «Install». Αν προτείνει επιπλέον προγράμματα, μπορείς να τα παραλείψεις.",
+      "allowedHosts": [
+        "dlcdnets.asus.com"
+      ],
+      "signer": "ASUSTeK COMPUTER INC.",
+      "silentArgs": [],
+      "okExitCodes": [
+        0
+      ],
+      "installedMatch": [
+        "^ASUS DriverHub"
+      ],
+      "mayOfferBios": true,
+      "openHint": "Άνοιξε το «ASUS DriverHub» → «Available Updates»: αν υπάρχει BIOS, γράφει την έκδοσή του· διάλεξέ το μόνο αφού τελειώσουν οι έλεγχοι του agent.",
+      "supportUrl": "https://www.asus.com/support/download-center/",
+      "license": "ASUS (δωρεάν εργαλείο)",
+      "commercialUseFree": true,
+      "privateUseFree": true
+    },
+    {
+      "id": "dt-msi-center",
+      "biosOnly": true,
+      "name": "MSI Center",
+      "vendor": "MSI",
+      "role": "oem",
+      "match": {
+        "systemMakers": [
+          "^Micro-Star\\b",
+          "^MSI\\b"
+        ]
+      },
+      "platforms": [
+        "pc",
+        "server"
+      ],
+      "kind": "exe",
+      "source": "manual",
+      "manualPage": "https://www.msi.com/support",
+      "manualHint": "Στη σελίδα υποστήριξης της MSI βρες το μοντέλο της μητρικής σου → «Utility» → «MSI Center» και κατέβασέ το.",
+      "manualDomains": [
+        "msi.com"
+      ],
+      "fileKinds": [
+        "exe",
+        "zip"
+      ],
+      "install": "interactive",
+      "interactiveHint": "Στον οδηγό εγκατάστασης πάτα «Next», αποδέξου την άδεια και πάτα «Install». Αν προτείνει επιπλέον προγράμματα, μπορείς να τα παραλείψεις.",
+      "allowedHosts": [
+        "download.msi.com"
+      ],
+      "signer": "Micro-Star International CO., LTD.",
+      "silentArgs": [],
+      "okExitCodes": [
+        0
+      ],
+      "installedMatch": [
+        "^MSI Center"
+      ],
+      "mayOfferBios": true,
+      "openHint": "Άνοιξε το «MSI Center» → «Support» → «Live Update» → «Advance»: αν υπάρχει BIOS, γράφει την έκδοσή του· διάλεξέ το μόνο αφού τελειώσουν οι έλεγχοι του agent.",
+      "supportUrl": "https://www.msi.com/support",
+      "license": "MSI (δωρεάν εργαλείο)",
+      "commercialUseFree": true,
+      "privateUseFree": true
+    },
+    {
+      "id": "dt-gigabyte-gcc",
+      "biosOnly": true,
+      "name": "GIGABYTE Control Center",
+      "vendor": "GIGABYTE",
+      "role": "oem",
+      "match": {
+        "systemMakers": [
+          "^Gigabyte\\b",
+          "^GIGA-BYTE\\b"
+        ]
+      },
+      "platforms": [
+        "pc",
+        "server"
+      ],
+      "kind": "exe",
+      "source": "manual",
+      "manualPage": "https://www.gigabyte.com/WebPage/942/global/",
+      "manualHint": "Στη σελίδα της GIGABYTE για το GIGABYTE Control Center πάτα «Download» (πλήρες πακέτο εγκατάστασης).",
+      "manualDomains": [
+        "gigabyte.com"
+      ],
+      "fileKinds": [
+        "exe",
+        "zip"
+      ],
+      "install": "interactive",
+      "interactiveHint": "Στον οδηγό εγκατάστασης πάτα «Next», αποδέξου την άδεια και πάτα «Install». Αν προτείνει επιπλέον προγράμματα, μπορείς να τα παραλείψεις.",
+      "allowedHosts": [
+        "download.gigabyte.com"
+      ],
+      "signer": "GIGA-BYTE TECHNOLOGY CO., LTD.",
+      "silentArgs": [],
+      "okExitCodes": [
+        0
+      ],
+      "installedMatch": [
+        "^GIGABYTE Control Center"
+      ],
+      "mayOfferBios": true,
+      "openHint": "Άνοιξε το «GIGABYTE Control Center» → «Update Center»: αν υπάρχει BIOS, γράφει την έκδοσή του· διάλεξέ το μόνο αφού τελειώσουν οι έλεγχοι του agent.",
+      "supportUrl": "https://www.gigabyte.com/Support",
+      "license": "GIGABYTE (δωρεάν εργαλείο)",
+      "commercialUseFree": true,
+      "privateUseFree": true
+    },
+    {
+      "id": "dt-asrock-appshop",
+      "biosOnly": true,
+      "name": "ASRock APP Shop",
+      "vendor": "ASRock",
+      "role": "oem",
+      "match": {
+        "systemMakers": [
+          "^ASRock\\b"
+        ]
+      },
+      "platforms": [
+        "pc",
+        "server"
+      ],
+      "kind": "exe",
+      "source": "manual",
+      "manualPage": "https://www.asrock.com/feature/appshop/index.html",
+      "manualHint": "Στη σελίδα της ASRock για το APP Shop πάτα «Download».",
+      "manualDomains": [
+        "asrock.com"
+      ],
+      "fileKinds": [
+        "exe",
+        "zip"
+      ],
+      "install": "interactive",
+      "interactiveHint": "Στον οδηγό εγκατάστασης πάτα «Next», αποδέξου την άδεια και πάτα «Install». Αν προτείνει επιπλέον προγράμματα, μπορείς να τα παραλείψεις.",
+      "allowedHosts": [
+        "download.asrock.com"
+      ],
+      "signer": "ASRock Incorporation",
+      "silentArgs": [],
+      "okExitCodes": [
+        0
+      ],
+      "installedMatch": [
+        "^ASRock APP Shop",
+        "^APP Shop"
+      ],
+      "mayOfferBios": true,
+      "openHint": "Άνοιξε το «ASRock APP Shop» → «BIOS & Drivers». BIOS μόνο μετά τους ελέγχους του agent· αν γράφει «bridge» ή άλλους επεξεργαστές, ΜΗΝ το διαλέξεις: τεχνικός.",
+      "supportUrl": "https://www.asrock.com/support/index.asp",
+      "license": "ASRock (δωρεάν εργαλείο)",
+      "commercialUseFree": true,
+      "privateUseFree": true
     }
   ],
   "vendorSupport": [
+    {
+      "id": "vs-poly",
+      "name": "Poly / Plantronics (ακουστικά, HP)",
+      "usbVendors": [
+        "047f",
+        "095d"
+      ],
+      "systemMakers": [
+        "^Plantronics"
+      ],
+      "url": "https://www.hp.com/us-en/poly/software-and-services/software/poly-lens/app.html"
+    },
+    {
+      "id": "vs-jabra",
+      "name": "Jabra (ακουστικά)",
+      "usbVendors": [
+        "0b0e"
+      ],
+      "systemMakers": [
+        "^GN Netcom"
+      ],
+      "url": "https://www.jabra.com/software-and-services/jabra-direct"
+    },
+    {
+      "id": "vs-epos",
+      "name": "EPOS / Sennheiser (ακουστικά)",
+      "usbVendors": [
+        "1395"
+      ],
+      "systemMakers": [
+        "^EPOS"
+      ],
+      "url": "https://www.eposaudio.com/en-us/software/epos-connect/"
+    },
+    {
+      "id": "vs-logitech",
+      "name": "Logitech",
+      "usbVendors": [
+        "046d"
+      ],
+      "systemMakers": [
+        "^Logitech"
+      ],
+      "url": "https://support.logi.com/"
+    },
+    {
+      "id": "vs-steelseries",
+      "name": "SteelSeries",
+      "usbVendors": [
+        "1038"
+      ],
+      "systemMakers": [
+        "^SteelSeries"
+      ],
+      "url": "https://steelseries.com/gg"
+    },
+    {
+      "id": "vs-corsair",
+      "name": "Corsair",
+      "usbVendors": [
+        "1b1c"
+      ],
+      "systemMakers": [
+        "^Corsair"
+      ],
+      "url": "https://www.corsair.com/us/en/s/downloads"
+    },
+    {
+      "id": "vs-razer",
+      "name": "Razer",
+      "usbVendors": [
+        "1532"
+      ],
+      "systemMakers": [
+        "^Razer USA"
+      ],
+      "url": "https://www.razer.com/synapse-4"
+    },
+    {
+      "id": "vs-creative",
+      "name": "Creative (Sound Blaster)",
+      "usbVendors": [
+        "041e"
+      ],
+      "systemMakers": [
+        "^Creative"
+      ],
+      "url": "https://support.creative.com/"
+    },
+    {
+      "id": "vs-cmedia",
+      "name": "C-Media (chip σε πολλές οικονομικές κάρτες, π.χ. Sweex)",
+      "usbVendors": [
+        "0d8c"
+      ],
+      "systemMakers": [
+        "^C-Media"
+      ],
+      "url": "https://www.cmedia.com.tw/support/download_center"
+    },
+    {
+      "id": "vs-motu",
+      "name": "MOTU",
+      "usbVendors": [
+        "07fd"
+      ],
+      "systemMakers": [
+        "^MOTU"
+      ],
+      "url": "https://motu.com/en-us/download/"
+    },
+    {
+      "id": "vs-m-audio",
+      "name": "M-Audio",
+      "usbVendors": [
+        "0763"
+      ],
+      "systemMakers": [
+        "^M-Audio"
+      ],
+      "url": "https://www.m-audio.com/drivers"
+    },
+    {
+      "id": "vs-arturia",
+      "name": "Arturia",
+      "usbVendors": [
+        "1c75"
+      ],
+      "systemMakers": [
+        "^Arturia"
+      ],
+      "url": "https://www.arturia.com/support/downloads-manuals"
+    },
+    {
+      "id": "vs-esi",
+      "name": "ESI",
+      "usbVendors": [
+        "2573",
+        "0a92"
+      ],
+      "systemMakers": [
+        "^ESI Audio"
+      ],
+      "url": "https://download.esi-audio.com/"
+    },
+    {
+      "id": "vs-hercules",
+      "name": "Hercules / Guillemot",
+      "usbVendors": [
+        "06f8"
+      ],
+      "systemMakers": [
+        "^Guillemot"
+      ],
+      "url": "https://support.hercules.com/en/product/djconsole-en/"
+    },
+    {
+      "id": "vs-roland",
+      "name": "Roland",
+      "usbVendors": [
+        "0582"
+      ],
+      "systemMakers": [
+        "^Roland"
+      ],
+      "url": "https://www.roland.com/us/support/by_product/rubix22/updates_drivers/3a8362ae-b4e3-473d-b325-2e88c689bd6a/"
+    },
+    {
+      "id": "vs-zoom",
+      "name": "Zoom",
+      "usbVendors": [
+        "1686"
+      ],
+      "systemMakers": [
+        "^ZOOM Corporation"
+      ],
+      "url": "https://zoomcorp.com/en/jp/audio-interface/"
+    },
+    {
+      "id": "vs-tascam",
+      "name": "TASCAM / TEAC",
+      "usbVendors": [
+        "0644",
+        "1604"
+      ],
+      "systemMakers": [
+        "^TASCAM"
+      ],
+      "url": "https://tascam.jp/int/"
+    },
+    {
+      "id": "vs-cambridge-audio",
+      "name": "Cambridge Audio",
+      "usbVendors": [
+        "22e8"
+      ],
+      "systemMakers": [
+        "^Cambridge Audio"
+      ],
+      "url": "https://www.cambridgeaudio.com/eur/driver-updates"
+    },
+    {
+      "id": "vs-fiio",
+      "name": "FiiO",
+      "usbVendors": [
+        "2972"
+      ],
+      "systemMakers": [
+        "^FiiO"
+      ],
+      "url": "https://www.fiio.com/newsinfo/765462.html"
+    },
+    {
+      "id": "vs-korg",
+      "name": "KORG",
+      "usbVendors": [
+        "0944"
+      ],
+      "systemMakers": [
+        "^KORG"
+      ],
+      "url": "https://www.korg.com/us/support/download/software/0/529/2583/"
+    },
+    {
+      "id": "vs-apogee",
+      "name": "Apogee",
+      "usbVendors": [
+        "0c60"
+      ],
+      "systemMakers": [
+        "^Apogee"
+      ],
+      "url": "https://apogeedigital.com/download-files/"
+    },
+    {
+      "id": "vs-marantz",
+      "name": "Denon / Marantz",
+      "usbVendors": [
+        "154e"
+      ],
+      "systemMakers": [
+        "^Marantz"
+      ],
+      "url": "https://support.marantz.com/app/answers/detail/a_id/1973/~/where-to-find-the-windows-os-audio-drivers-for-my-marantz-model"
+    },
+    {
+      "id": "vs-focusrite",
+      "name": "Focusrite / Novation",
+      "usbVendors": [
+        "1235"
+      ],
+      "systemMakers": [
+        "^Focusrite"
+      ],
+      "url": "https://downloads.focusrite.com/focusrite"
+    },
+    {
+      "id": "vs-rme",
+      "name": "RME",
+      "usbVendors": [
+        "2a39"
+      ],
+      "systemMakers": [
+        "^RME"
+      ],
+      "url": "https://www.rme-audio.de/downloads.html"
+    },
+    {
+      "id": "vs-presonus",
+      "name": "PreSonus",
+      "usbVendors": [
+        "194f"
+      ],
+      "systemMakers": [
+        "^PreSonus"
+      ],
+      "url": "https://support.presonus.com/hc/en-us/articles/210046243-Where-can-I-find-the-latest-drivers-for-my-PreSonus-device"
+    },
+    {
+      "id": "vs-native-instruments",
+      "name": "Native Instruments",
+      "usbVendors": [
+        "17cc"
+      ],
+      "systemMakers": [
+        "^Native"
+      ],
+      "url": "https://support.native-instruments.com/support/solutions/articles/69000882238-native-instruments-drivers-other-files"
+    },
+    {
+      "id": "vs-behringer",
+      "name": "Behringer",
+      "usbVendors": [
+        "1397"
+      ],
+      "systemMakers": [
+        "^Behringer"
+      ],
+      "url": "https://www.behringer.com/"
+    },
+    {
+      "id": "vs-steinberg",
+      "name": "Steinberg / Yamaha",
+      "usbVendors": [
+        "0499",
+        "0a4e"
+      ],
+      "systemMakers": [
+        "^Steinberg"
+      ],
+      "url": "https://o.steinberg.net/en/support/downloads_hardware/yamaha_steinberg_usb_driver.html"
+    },
     {
       "id": "vs-amd",
       "name": "AMD",
@@ -2471,7 +3123,8 @@
       "systemMakers": [
         "^(HPE|Hewlett Packard Enterprise)\\b"
       ],
-      "url": "https://support.hpe.com/"
+      "url": "https://support.hpe.com/",
+      "note": "Το «Service Pack for ProLiant» της HPE (drivers και firmware του server) κατεβαίνει μόνο με λογαριασμό HPE και ενεργή εγγύηση ή σύμβαση του ίδιου του server. Αν ο κάτοχος έχει τέτοιο δικαίωμα, το παίρνει ο ίδιος ή ο τεχνικός του από την HPE."
     },
     {
       "id": "vs-hp",
@@ -2629,9 +3282,119 @@
       },
       "license": "MIT",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "verified": {
         "signer": ".NET",
         "sha256": "37aa8a02acc1973ddd7e3de993a02007ccef26b48fa35b09d087fa8ab4602795"
+      }
+    },
+    {
+      "id": "pr-pawnio",
+      "name": "PawnIO 2.2.0 (driver ανάγνωσης αισθητήρων, namazso)",
+      "kind": "exe",
+      "url": "https://github.com/namazso/PawnIO.Setup/releases/download/2.2.0/PawnIO_setup.exe",
+      "allowedHosts": [
+        "github.com",
+        "objects.githubusercontent.com",
+        "release-assets.githubusercontent.com"
+      ],
+      "signer": "namazso.eu",
+      "sha256": "1f519a22e47187f70a1379a48ca604981c4fcf694f4e65b734aaa74a9fba3032",
+      "version": "2.2.0",
+      "silentArgs": [
+        "-install",
+        "-silent"
+      ],
+      "okExitCodes": [
+        0,
+        3010
+      ],
+      "detect": {
+        "pawnio": true
+      },
+      "license": "GPL-2.0 με εξαίρεση διεπαφής",
+      "commercialUseFree": true,
+      "privateUseFree": true,
+      "verified": {
+        "signer": "namazso.eu",
+        "sha256": "1f519a22e47187f70a1379a48ca604981c4fcf694f4e65b734aaa74a9fba3032"
+      }
+    },
+    {
+      "id": "pr-lhm-lib",
+      "name": "LibreHardwareMonitorLib 0.9.6 (μόνο οι βιβλιοθήκες ανάγνωσης)",
+      "kind": "zip",
+      "url": "https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases/download/v0.9.6/LibreHardwareMonitor.zip",
+      "allowedHosts": [
+        "github.com",
+        "objects.githubusercontent.com",
+        "release-assets.githubusercontent.com"
+      ],
+      "sha256": "086d9f1b5a99e643edc2cfaaac16051685b551e4c5ac0b32a57c58c0e529c001",
+      "version": "0.9.6",
+      "files": [
+        {
+          "name": "LibreHardwareMonitorLib.dll",
+          "sha256": "6ebc194316536ba61af5be24508ad9fcbb2ecc685e716c12e787c79530f66bf0"
+        },
+        {
+          "name": "BlackSharp.Core.dll",
+          "sha256": "cafb93afcc8d8a367e21f619673d05c06887d8964867fed1371f02ded1cd3e23"
+        },
+        {
+          "name": "DiskInfoToolkit.dll",
+          "sha256": "1acbf51b3c10c51c986cf43021680d34a2e38d9a5ba652bcfa9a1b5f7fc09800"
+        },
+        {
+          "name": "RAMSPDToolkit-NDD.dll",
+          "sha256": "b6882354c7c8ec186617e421507743dbfae09c5c1fc24cef76a1d0c0c26651de"
+        },
+        {
+          "name": "HidSharp.dll",
+          "sha256": "d86690efde30ea9179f669320f39148853793b743a98b531afeaf30598e22f54"
+        },
+        {
+          "name": "System.Memory.dll",
+          "sha256": "d5e8e4866f9cfa66f7765660f84b210198893e55335487afe5ebda342c0e913d"
+        },
+        {
+          "name": "System.Buffers.dll",
+          "sha256": "2d78d770c9cb997199154ae8c018b9f1d1efbc86729f7264dde6dbad2a12cac3"
+        },
+        {
+          "name": "System.Numerics.Vectors.dll",
+          "sha256": "20c2fa81b8c70d651099d762954f285fd4f942e63b2d7217c145dab8d4b2f4c9"
+        },
+        {
+          "name": "System.Runtime.CompilerServices.Unsafe.dll",
+          "sha256": "08cbd7278b66f1e68425a82d4b97181a4130d93e3dd91831407aba7212ccdacf"
+        },
+        {
+          "name": "System.Threading.AccessControl.dll",
+          "sha256": "5e3a3902f04f840c0fc1f9c2f249f804f6cfdf7901b2e06778bc2a4603ae4694"
+        },
+        {
+          "name": "System.Security.AccessControl.dll",
+          "sha256": "ff14c5f628b9a6798d173aefbba0a43d61e66f715108e2576ac0d3dfab9071d0"
+        },
+        {
+          "name": "System.Security.Principal.Windows.dll",
+          "sha256": "b4d8e15adc235d0e858e39b5133e5d00a4baa8c94f4f39e3b5e791b0f9c0c806"
+        },
+        {
+          "name": "Microsoft.Bcl.HashCode.dll",
+          "sha256": "3a4e851ee5fc0f6182aa5a3d65dc56fcd6979b65334b5c3b92fbdc791457c0ab"
+        }
+      ],
+      "detect": {
+        "sensorLib": "0.9.6"
+      },
+      "license": "MPL-2.0 (εξαρτήσεις: MPL-2.0, Apache-2.0, MIT)",
+      "commercialUseFree": true,
+      "privateUseFree": true,
+      "verified": {
+        "signer": "(χωρίς υπογραφή - καρφωμένα αποτυπώματα)",
+        "sha256": "086d9f1b5a99e643edc2cfaaac16051685b551e4c5ac0b32a57c58c0e529c001"
       }
     }
   ],
@@ -2659,10 +3422,61 @@
       ],
       "license": "Microsoft (δωρεάν)",
       "commercialUseFree": true,
+      "privateUseFree": true,
       "verified": {
         "signer": "Microsoft Corporation",
         "sha256": "a54d847bc7da71e7e291ba321c80cf6e2f0345b20e399f11670378912d0db14a"
       }
+    }
+  ],
+  "upsTools": [
+    {
+      "id": "us-apc",
+      "name": "PowerChute Serial Shutdown",
+      "vendor": "APC (Schneider Electric)",
+      "brandMatch": "(?i)\\b(APC|Schneider|Back-?UPS|Smart-?UPS|Easy ?UPS)\\b",
+      "url": "https://www.se.com/us/en/product-range/137943580-powerchute-serial-shutdown",
+      "steps": [
+        "Σύνδεσε το καλώδιο επικοινωνίας του UPS (USB ή σειριακό) στον υπολογιστή.",
+        "Στη σελίδα της APC άνοιξε «Software» και κατέβασε το «PowerChute Serial Shutdown» για Windows.",
+        "Τρέξε την εγκατάσταση ως διαχειριστής και διάλεξε τον τύπο της σύνδεσης (USB ή σειριακό).",
+        "Όρισε να κλείνει ο υπολογιστής πριν τελειώσει η μπαταρία."
+      ],
+      "license": "APC (δωρεάν πρόγραμμα)",
+      "commercialUseFree": true,
+      "privateUseFree": true
+    },
+    {
+      "id": "us-eaton",
+      "name": "Intelligent Power Protector",
+      "vendor": "Eaton",
+      "brandMatch": "(?i)\\b(Eaton|MGE|Powerware)\\b",
+      "url": "https://www.eaton.com/IPP",
+      "steps": [
+        "Σύνδεσε το καλώδιο επικοινωνίας του UPS (USB, σειριακό) ή βάλε το UPS στο δίκτυο, αν έχει κάρτα δικτύου.",
+        "Στη σελίδα της Eaton κατέβασε το «Intelligent Power Protector» για Windows.",
+        "Τρέξε την εγκατάσταση ως διαχειριστής και στην οθόνη του διάλεξε το UPS που τροφοδοτεί αυτόν τον υπολογιστή.",
+        "Όρισε να κλείνει ο υπολογιστής πριν τελειώσει η μπαταρία."
+      ],
+      "license": "Eaton (δωρεάν πρόγραμμα)",
+      "commercialUseFree": true,
+      "privateUseFree": true
+    },
+    {
+      "id": "us-cyberpower",
+      "name": "PowerPanel Business",
+      "vendor": "CyberPower",
+      "brandMatch": "(?i)\\bCyber ?Power\\b",
+      "url": "https://www.cyberpower.com/global/en/product/sku/powerpanel_business_for_windows",
+      "steps": [
+        "Σύνδεσε το καλώδιο επικοινωνίας του UPS (USB ή σειριακό). Αν το UPS είναι συνδεδεμένο σε άλλον υπολογιστή, χρειάζεται το «Remote».",
+        "Στη σελίδα της CyberPower κατέβασε το «PowerPanel Business» για Windows.",
+        "Στην εγκατάσταση διάλεξε «Local» (το UPS είναι συνδεδεμένο εδώ) ή «Remote» (είναι σε άλλον υπολογιστή). Το «Management» δεν χρειάζεται.",
+        "Όρισε να κλείνει ο υπολογιστής πριν τελειώσει η μπαταρία."
+      ],
+      "license": "CyberPower (δωρεάν, Local/Remote)",
+      "commercialUseFree": true,
+      "privateUseFree": true
     }
   ]
 }
