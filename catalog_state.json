@@ -81,7 +81,7 @@
     "vs-hpe#url": 0,
     "vs-hp#url": 0,
     "vs-asus#url": 0,
-    "vs-acer#url": 19,
+    "vs-acer#url": 20,
     "vs-asrock#url": 0,
     "vs-broadcom#url": 0,
     "vs-qualcomm#url": 0,
@@ -123,7 +123,11 @@
     "us-cyberpower#url": 0,
     "dt-hp-hpia#inst": 0,
     "pr-pawnio#inst": 0,
-    "pr-lhm-lib#inst": 0
+    "pr-lhm-lib#inst": 0,
+    "sc-brother-iprint#src": 0,
+    "sc-epson-scan2#src": 0,
+    "sc-brother-iprint#inst": 1,
+    "sc-epson-scan2#inst": 0
   },
   "suspended": {
     "eol-office": false,
@@ -248,7 +252,10 @@
     "us-cyberpower#url": false,
     "dt-hp-hpia#inst": false,
     "pr-pawnio#inst": false,
-    "pr-lhm-lib#inst": false
+    "pr-lhm-lib#inst": false,
+    "sc-brother-iprint#src": false,
+    "sc-epson-scan2#src": false,
+    "sc-epson-scan2#inst": false
   },
   "reasons": {
     "eol-office": "",
@@ -374,6 +381,10 @@
     "us-cyberpower#url": "",
     "dt-hp-hpia#inst": "",
     "pr-pawnio#inst": "",
-    "pr-lhm-lib#inst": ""
+    "pr-lhm-lib#inst": "",
+    "sc-brother-iprint#src": "",
+    "sc-epson-scan2#src": "",
+    "sc-brother-iprint#inst": "υπερβολικό μέγεθος",
+    "sc-epson-scan2#inst": ""
   }
 }

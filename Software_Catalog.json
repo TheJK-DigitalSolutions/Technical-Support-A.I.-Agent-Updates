@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25",
+  "updated": "2027-01-02",
   "note": "Κατάλογος λογισμικού (Κανόνας 17/21). Ένα ΚΟΙΝΟ αρχείο για ιδιώτες και επιχειρήσεις: μόνο εγγραφές δωρεάν και για επιχειρήσεις. Η ΛΙΣΤΑ εγγραφών είναι seed που εγκρίνεται σε κάθε έκδοση· τα στοιχεία (URL, άδεια, ενεργό project, λήξη υποστήριξης, υπογραφή installers) ανανεώνονται αυτόματα από το workflow catalogs.yml. Εγγραφή με suspended:true παραλείπεται από τον agent.",
   "categories": [
     {
@@ -3477,6 +3477,87 @@
       "license": "CyberPower (δωρεάν, Local/Remote)",
       "commercialUseFree": true,
       "privateUseFree": true
+    }
+  ],
+  "scanTools": [
+    {
+      "id": "sc-brother-iprint",
+      "name": "Brother iPrint&Scan",
+      "vendor": "Brother",
+      "models": "^Brother\\b",
+      "platforms": [
+        "pc",
+        "server"
+      ],
+      "kind": "exe",
+      "url": "https://update-akamai.brother.co.jp/APP/iPrintScan-Setup-17_6_0_5.exe",
+      "latestFrom": {
+        "winget": "Brother.iPrintScan"
+      },
+      "allowedHosts": [
+        "update-akamai.brother.co.jp",
+        "download.brother.com"
+      ],
+      "signer": "Brother Industries, Ltd.",
+      "silentArgs": [
+        "/install",
+        "/quiet",
+        "/norestart"
+      ],
+      "okExitCodes": [
+        0,
+        1641,
+        3010
+      ],
+      "installedMatch": [
+        "^Brother iPrint ?& ?Scan"
+      ],
+      "openHint": "Άνοιξε το «Brother iPrint&Scan» από το μενού Έναρξη, διάλεξε τον εκτυπωτή σου και πάτα «Scan».",
+      "supportUrl": "https://support.brother.com/",
+      "license": "Brother (δωρεάν πρόγραμμα)",
+      "commercialUseFree": true,
+      "privateUseFree": true
+    },
+    {
+      "id": "sc-epson-scan2",
+      "name": "Epson Scan 2",
+      "vendor": "Epson",
+      "models": "^(SEIKO )?EPSON\\b",
+      "platforms": [
+        "pc"
+      ],
+      "kind": "exe",
+      "url": "https://download.epson-europe.com/pub/download/6784/epson678483eu.exe",
+      "latestFrom": {
+        "winget": "EPSON.EpsonScan2"
+      },
+      "allowedHosts": [
+        "download.epson-europe.com"
+      ],
+      "allowedPathPrefixes": {
+        "download.epson-europe.com": [
+          "/pub/download/"
+        ]
+      },
+      "signer": "SEIKO EPSON CORPORATION",
+      "install": "interactive",
+      "interactiveHint": "Στον οδηγό της Epson διάλεξε γλώσσα, αποδέξου την άδεια και πάτα «Install». Αν πει ότι το μοντέλο σου δεν υποστηρίζεται, κλείσε τον: θα σου δώσω τη σελίδα του μοντέλου.",
+      "silentArgs": [],
+      "okExitCodes": [
+        0
+      ],
+      "installedMatch": [
+        "^Epson Scan 2$"
+      ],
+      "openHint": "Άνοιξε το «Epson Scan 2» από το μενού Έναρξη, διάλεξε τον εκτυπωτή σου και πάτα «Scan».",
+      "supportUrl": "https://www.epson.eu/",
+      "license": "Epson (δωρεάν πρόγραμμα)",
+      "commercialUseFree": true,
+      "privateUseFree": true,
+      "verified": {
+        "signer": "SEIKO EPSON CORPORATION",
+        "sha256": "fb67536fc311ecb462593040adef6c60813405cd2e6e5244bf0b5d13b52b1cae"
+      }
     }
   ]
 }
